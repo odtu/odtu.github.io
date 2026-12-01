@@ -3,7 +3,7 @@
 # to hide one, add its DOI to exclude_dois in scripts/publications_config.yml.
 - title: Static and Dynamic Planar Eccentricity Analysis for Different Pole-Slot Combinations of Axial-Flux PM Motors with PCB Stator
   authors: Ö. Gülsuna, E. Topaloğlu, I. E. Altunkol, <b>O. Keysan</b>
-  venue: null
+  venue: Energy Conversion Congress and Expo Europe (ECCE Europe)
   kind: conference
   year: 2026
   date: '2026-09-01'
@@ -14,9 +14,48 @@
   pis:
   - Ozan Keysan
   openalex: W7224840243
+- title: Loss- and Thermal-Constrained Design of a PCB Stator Double-Rotor Axial-Flux Motor for Immersed Pump Applications
+  authors: S. Sansoni, A. Fracassi, M. Gubitosa, I. E. Altunkol, E. Topaloğlu, <b>O. Keysan</b>
+  venue: International Conference on Electrical Machines (ICEM)
+  kind: conference
+  year: 2026
+  date: '2026-09-01'
+  doi: 10.1109/icem68283.2026.11757632
+  url: https://doi.org/10.1109/icem68283.2026.11757632
+  pdf: null
+  cites: 0
+  pis:
+  - Ozan Keysan
+  openalex: W7225144478
+- title: Grid Code Compliant Control Parameter Tuning on Type-4 Wind Turbine Dynamic Simulation Models with PSO
+  authors: F. Erden, O. Üstündağ, B. Özçelik, M. Koç, <b>M. Göl</b>
+  venue: null
+  kind: conference
+  year: 2026
+  date: '2026-09-01'
+  doi: 10.1109/posydys68331.2026.11779840
+  url: https://doi.org/10.1109/posydys68331.2026.11779840
+  pdf: null
+  cites: 0
+  pis:
+  - Murat Göl
+  openalex: W7236572914
+- title: Design and Validation of a Low-Speed PCB Hub Motor for Agricultural Steering Applications
+  authors: I. E. Altunkol, Ö. Gülsuna, İ. Macit, G. Tonay, <b>O. Keysan</b>
+  venue: International Conference on Electrical Machines (ICEM)
+  kind: conference
+  year: 2026
+  date: '2026-09-01'
+  doi: 10.1109/icem68283.2026.11757591
+  url: https://doi.org/10.1109/icem68283.2026.11757591
+  pdf: https://hdl.handle.net/11511/121933
+  cites: 0
+  pis:
+  - Ozan Keysan
+  openalex: W7225188891
 - title: Design and Control of Back-to-Back Three-Level NPC Converters for Soft Open Point Applications in AC Distribution Networks
   authors: O. Altun, S. İdacı, M. A. Evlice, K. Parlaktuna, E. Taş, A. Uzunalioğlu, U. Deveci, <b>O. Keysan</b>, <b>M. Göl</b>
-  venue: null
+  venue: Energy Conversion Congress and Expo Europe (ECCE Europe)
   kind: conference
   year: 2026
   date: '2026-09-01'
@@ -46,11 +85,11 @@
   venue: International Conference on Mobile Systems, Applications, and Services
   kind: conference
   year: 2026
-  date: '2026-06-02'
+  date: '2026-06-20'
   doi: 10.1145/3812836.3814773
   url: https://doi.org/10.1145/3812836.3814773
   pdf: null
-  cites: 0
+  cites: 1
   pis:
   - Keyvan Firuzi
   openalex: W7163134782
@@ -94,7 +133,7 @@
   - Keyvan Firuzi
   openalex: W7151752522
 - title: Noninvasive condition monitoring for eccentricity fault detection in large hydro generators
-  authors: A. T. Lemeski, D. Tekgun, <b>O. Keysan</b>, K. Leblebi̇ci̇oğlu, <b>M. Göl</b>
+  authors: A. T. Lemeski, D. Tekgun, <b>O. Keysan</b>, K. Leblebicioğlu, <b>M. Göl</b>
   venue: TURKISH JOURNAL OF ELECTRICAL ENGINEERING & COMPUTER SCIENCES
   kind: journal
   year: 2026
@@ -102,7 +141,7 @@
   doi: 10.55730/1300-0632.4163
   url: https://doi.org/10.55730/1300-0632.4163
   pdf: null
-  cites: 2
+  cites: 3
   pis:
   - Ozan Keysan
   - Murat Göl
@@ -129,7 +168,7 @@
   doi: 10.1016/j.solener.2025.114197
   url: https://doi.org/10.1016/j.solener.2025.114197
   pdf: null
-  cites: 8
+  cites: 13
   pis:
   - Murat Göl
   openalex: W4417073578
@@ -155,7 +194,7 @@
   doi: 10.1109/tps.2025.3619078
   url: https://doi.org/10.1109/tps.2025.3619078
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105019967529&origin=inward
-  cites: 1
+  cites: 3
   pis:
   - Ozan Keysan
   openalex: W4415481267
@@ -181,7 +220,7 @@
   doi: 10.1109/isgteurope64741.2025.11305616
   url: https://doi.org/10.1109/isgteurope64741.2025.11305616
   pdf: null
-  cites: 0
+  cites: 1
   pis:
   - Murat Göl
   openalex: W7117547481
@@ -198,6 +237,19 @@
   pis:
   - Murat Göl
   openalex: W7117574339
+- title: Numerical and Experimental Evaluation of Indirect Cold Atmospheric Plasma for Breast Cancer Treatment
+  authors: M. Keykhali, <b>K. Firuzi</b>
+  venue: IEEE Transactions on Plasma Science
+  kind: journal
+  year: 2025
+  date: '2025-10-08'
+  doi: 10.1109/tps.2025.3615738
+  url: https://doi.org/10.1109/tps.2025.3615738
+  pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105019090053&origin=inward
+  cites: 1
+  pis:
+  - Keyvan Firuzi
+  openalex: W4414956264
 - title: Calculation of the Inertia Constant from the Turbine Emergency Shutdown Data
   authors: F. Erden, <b>M. Göl</b>
   venue: International Universities Power Engineering Conference (UPEC)
@@ -219,8 +271,8 @@
   date: '2025-09-02'
   doi: 10.1109/upec65436.2025.11279922
   url: https://doi.org/10.1109/upec65436.2025.11279922
-  pdf: https://ieeexplore.ieee.org/abstract/document/11279922
-  cites: 0
+  pdf: https://hdl.handle.net/11511/121295
+  cites: 1
   pis:
   - Ozan Keysan
   - Murat Göl
@@ -238,9 +290,22 @@
   pis:
   - Ozan Keysan
   openalex: W4416727694
+- title: Pulse sequence analysis-based characterization of corona and surface discharges under DC voltages
+  authors: M. Çoban, <b>K. Firuzi</b>, S. S. Tezcan
+  venue: Electric Power Systems Research
+  kind: journal
+  year: 2025
+  date: '2025-08-27'
+  doi: 10.1016/j.epsr.2025.112168
+  url: https://doi.org/10.1016/j.epsr.2025.112168
+  pdf: https://hdl.handle.net/11511/115971
+  cites: 2
+  pis:
+  - Keyvan Firuzi
+  openalex: W4413739173
 - title: Two-Stage Distribution Network Reconfiguration Considering Shunt Compensation
   authors: A. M. Vaniar, <b>M. Göl</b>
-  venue: null
+  venue: IEEE PowerTech Conference
   kind: conference
   year: 2025
   date: '2025-06-29'
@@ -253,7 +318,7 @@
   openalex: W4414956938
 - title: 'Two-Layer Model Predictive Control of Microgrids: Cost Optimization and Resilience Through Adaptive Setpoint Coordination'
   authors: T. Nizamioğlu, S. Rahimi, <b>M. Göl</b>
-  venue: null
+  venue: IEEE PowerTech Conference
   kind: conference
   year: 2025
   date: '2025-06-29'
@@ -266,7 +331,7 @@
   openalex: W4414956962
 - title: Sensitivity and Collinearity Analysis of Power Plant Machine Parameters During Symmetrical and Unsymmetrical Faults
   authors: M. B. Kebabcı, F. Erden, <b>M. Göl</b>
-  venue: null
+  venue: IEEE PowerTech Conference
   kind: conference
   year: 2025
   date: '2025-06-29'
@@ -279,7 +344,7 @@
   openalex: W4414956559
 - title: Flexibility Management Through a Sensitivity Matrix for Ring Operated Power Distribution Systems
   authors: K. Parlaktuna, E. Dursun, M. Özcan, <b>M. Göl</b>
-  venue: null
+  venue: IEEE PowerTech Conference
   kind: conference
   year: 2025
   date: '2025-06-29'
@@ -290,6 +355,19 @@
   pis:
   - Murat Göl
   openalex: W4414941092
+- title: 'Nanocomposite-Based Insulation Systems: A Review of Materials and Techniques for High-Voltage Applications'
+  authors: S. Alipoori, <b>K. Firuzi</b>
+  venue: IEEE Transactions on Dielectrics and Electrical Insulation
+  kind: journal
+  year: 2025
+  date: '2025-05-30'
+  doi: 10.1109/tdei.2025.3574950
+  url: https://doi.org/10.1109/tdei.2025.3574950
+  pdf: null
+  cites: 17
+  pis:
+  - Keyvan Firuzi
+  openalex: W4410886691
 - title: Optimal sizing of a grid-connected DC microgrid for agricultural applications with water-energy management system considering battery cycle life
   authors: M. H. Mokhtare, <b>O. Keysan</b>
   venue: Energy Nexus
@@ -299,7 +377,7 @@
   doi: 10.1016/j.nexus.2025.100445
   url: https://doi.org/10.1016/j.nexus.2025.100445
   pdf: null
-  cites: 5
+  cites: 11
   pis:
   - Ozan Keysan
   openalex: W4410197331
@@ -355,6 +433,19 @@
   pis:
   - Murat Göl
   openalex: W4408023479
+- title: Implementation of Small-Scale Artificial Neural Networks for Power Electronics Applications
+  authors: Ö. Ş. Alemdar, <b>O. Keysan</b>
+  venue: Middle East Technical University - AVESIS
+  kind: conference
+  year: 2025
+  date: '2025-01-01'
+  doi: 10.30420/566541291
+  url: https://doi.org/10.30420/566541291
+  pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105013850633&origin=inward
+  cites: 0
+  pis:
+  - Ozan Keysan
+  openalex: W7110978865
 - title: 'Energy and Reserve Scheduling of Distribution Network in Presence of Electric Vehicle Aggregators: A Decentralized Approach'
   authors: A. T. Lemeski, R. Ebrahimi, A. Zakariazadeh, <b>K. Firuzi</b>
   venue: International Transactions on Electrical Energy Systems
@@ -364,7 +455,7 @@
   doi: 10.1155/etep/2291677
   url: https://doi.org/10.1155/etep/2291677
   pdf: null
-  cites: 2
+  cites: 5
   pis:
   - Keyvan Firuzi
   openalex: W4406883021
@@ -377,7 +468,7 @@
   doi: 10.1016/j.est.2024.115059
   url: https://doi.org/10.1016/j.est.2024.115059
   pdf: null
-  cites: 55
+  cites: 75
   pis:
   - Ozan Keysan
   openalex: W4405855009
@@ -429,7 +520,7 @@
   doi: 10.1016/j.epsr.2024.111079
   url: https://doi.org/10.1016/j.epsr.2024.111079
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85204458721&origin=inward
-  cites: 23
+  cites: 25
   pis:
   - Murat Göl
   openalex: W4402699395
@@ -442,7 +533,7 @@
   doi: 10.1109/pcic47799.2024.10832267
   url: https://doi.org/10.1109/pcic47799.2024.10832267
   pdf: https://hdl.handle.net/11511/116431
-  cites: 0
+  cites: 1
   pis:
   - Keyvan Firuzi
   openalex: W4406417682
@@ -494,7 +585,7 @@
   doi: 10.1016/j.est.2024.113176
   url: https://doi.org/10.1016/j.est.2024.113176
   pdf: null
-  cites: 82
+  cites: 101
   pis:
   - Ozan Keysan
   openalex: W4401289459
@@ -507,7 +598,7 @@
   doi: 10.1109/tie.2024.3390736
   url: https://doi.org/10.1109/tie.2024.3390736
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85193498382&origin=inward
-  cites: 11
+  cites: 15
   pis:
   - Ozan Keysan
   openalex: W4396982302
@@ -533,7 +624,7 @@
   doi: 10.1016/j.epsr.2024.110406
   url: https://doi.org/10.1016/j.epsr.2024.110406
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85190446214&origin=inward
-  cites: 4
+  cites: 7
   pis:
   - Murat Göl
   openalex: W4394866010
@@ -546,7 +637,7 @@
   doi: 10.1016/j.measurement.2024.114684
   url: https://doi.org/10.1016/j.measurement.2024.114684
   pdf: null
-  cites: 12
+  cites: 14
   pis:
   - Ozan Keysan
   openalex: W4394611262
@@ -559,10 +650,23 @@
   doi: 10.1049/rpg2.12970
   url: https://doi.org/10.1049/rpg2.12970
   pdf: null
-  cites: 2
+  cites: 4
   pis:
   - Ozan Keysan
   openalex: W4392106769
+- title: Adversarial Partial Discharge Signal Reconstruction and Denoising With an Encoder-Decoder Network
+  authors: <b>K. Firuzi</b>
+  venue: IEEE Access
+  kind: journal
+  year: 2024
+  date: '2024-01-01'
+  doi: 10.1109/access.2024.3439872
+  url: https://doi.org/10.1109/access.2024.3439872
+  pdf: null
+  cites: 6
+  pis:
+  - Keyvan Firuzi
+  openalex: W4401386929
 - title: Ripple Minimization in Asymmetric Interleaved DC–DC Converters Using Neural Networks
   authors: Ö. Ş. Alemdar, M. Ü. Öner, O. Altun, <b>O. Keysan</b>
   venue: IEEE Transactions on Power Electronics
@@ -572,7 +676,7 @@
   doi: 10.1109/tpel.2023.3339699
   url: https://doi.org/10.1109/tpel.2023.3339699
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85179784092&origin=inward
-  cites: 24
+  cites: 30
   pis:
   - Ozan Keysan
   openalex: W4389332109
@@ -628,6 +732,19 @@
   pis:
   - Murat Göl
   openalex: W4391341822
+- title: Nüve Malzemesi Eksenel Termal İletkenliğinin Bir Elektrik Makinasının Termal Performansı Üzerindeki Etkileri
+  authors: D. A. Yılmaz, <b>O. Keysan</b>, E. B. Özkan, Ö. Bayer
+  venue: Middle East Technical University - AVESIS
+  kind: conference
+  year: 2023
+  date: '2023-09-07'
+  doi: null
+  url: https://avesis.metu.edu.tr/publication/details/3b2678c4-3007-49f6-86ab-b238d97e3464/oai
+  pdf: null
+  cites: 0
+  pis:
+  - Ozan Keysan
+  openalex: W7241081334
 - title: Autonomous fault detection and diagnosis for permanent magnet synchronous motors using combined variational mode decomposition, the Hilbert-Huang transform, and a convolutional neural network
   authors: M. El-Dalahmeh, M. Al‐Greer, I. Bashir, M. El‐Dalahmeh, A. Demirel, <b>O. Keysan</b>
   venue: Computers & Electrical Engineering
@@ -637,7 +754,7 @@
   doi: 10.1016/j.compeleceng.2023.108894
   url: https://doi.org/10.1016/j.compeleceng.2023.108894
   pdf: null
-  cites: 65
+  cites: 73
   pis:
   - Ozan Keysan
   openalex: W4385518063
@@ -650,7 +767,7 @@
   doi: 10.1109/tpel.2023.3300531
   url: https://doi.org/10.1109/tpel.2023.3300531
   pdf: https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.22189435.v1
-  cites: 12
+  cites: 16
   pis:
   - Ozan Keysan
   openalex: W4385453032
@@ -675,8 +792,8 @@
   date: '2023-05-08'
   doi: 10.1109/tec.2023.3274052
   url: https://doi.org/10.1109/tec.2023.3274052
-  pdf: https://doi.org/10.36227/techrxiv.19145444
-  cites: 34
+  pdf: https://www.techrxiv.org/articles/preprint/Neural_Networks_Detect_Inter-Turn_Short_Circuit_Faults_Using_Inverter_Switching_Statistics/19145444/3/files/40572458.pdf
+  cites: 35
   pis:
   - Ozan Keysan
   openalex: W4375929112
@@ -689,12 +806,12 @@
   doi: 10.3390/electronics12092004
   url: https://doi.org/10.3390/electronics12092004
   pdf: https://www.mdpi.com/2079-9292/12/9/2004/pdf?version=1682489769
-  cites: 3
+  cites: 5
   pis:
   - Murat Göl
   openalex: W4367051281
 - title: Winding Type Alternation of a Refurbished Old Generator
-  authors: N. Tosun, G. Gülletutan, M. S. Yakut, D. A. Yilmaz, Ö. Bayer, <b>O. Keysan</b>
+  authors: N. Tosun, G. Gülletutan, M. S. Yakut, D. A. Yılmaz, Ö. Bayer, <b>O. Keysan</b>
   venue: IEEE Workshop on Electrical Machines Design, Control and Diagnosis
   kind: conference
   year: 2023
@@ -715,7 +832,7 @@
   doi: 10.1109/tpwrs.2023.3253842
   url: https://doi.org/10.1109/tpwrs.2023.3253842
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85149837282&origin=inward
-  cites: 6
+  cites: 10
   pis:
   - Murat Göl
   openalex: W4323644334
@@ -728,7 +845,7 @@
   doi: 10.1016/j.epsr.2023.109230
   url: https://doi.org/10.1016/j.epsr.2023.109230
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85148545746&origin=inward
-  cites: 4
+  cites: 6
   pis:
   - Murat Göl
   openalex: W4321768381
@@ -741,7 +858,7 @@
   doi: 10.1109/access.2023.3237684
   url: https://doi.org/10.1109/access.2023.3237684
   pdf: https://ieeexplore.ieee.org/ielx7/6287639/10005208/10018372.pdf
-  cites: 23
+  cites: 26
   pis:
   - Ozan Keysan
   openalex: W4316660919
@@ -754,7 +871,7 @@
   doi: 10.1109/tie.2022.3213908
   url: https://doi.org/10.1109/tie.2022.3213908
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85140718402&origin=inward
-  cites: 7
+  cites: 9
   pis:
   - Ozan Keysan
   openalex: W4312649853
@@ -767,7 +884,7 @@
   doi: 10.1109/tec.2022.3213896
   url: https://doi.org/10.1109/tec.2022.3213896
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85139820296&origin=inward
-  cites: 26
+  cites: 31
   pis:
   - Ozan Keysan
   openalex: W4312384473
@@ -793,7 +910,7 @@
   doi: 10.1109/upec55022.2022.9917666
   url: https://doi.org/10.1109/upec55022.2022.9917666
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85141444392&origin=inward
-  cites: 0
+  cites: 1
   pis:
   - Murat Göl
   openalex: W4312498940
@@ -806,7 +923,7 @@
   doi: 10.1109/upec55022.2022.9917806
   url: https://doi.org/10.1109/upec55022.2022.9917806
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85141498801&origin=inward
-  cites: 3
+  cites: 5
   pis:
   - Murat Göl
   openalex: W4312925805
@@ -832,7 +949,7 @@
   doi: 10.1109/tps.2022.3185803
   url: https://doi.org/10.1109/tps.2022.3185803
   pdf: https://hdl.handle.net/11511/100466
-  cites: 5
+  cites: 6
   pis:
   - Ozan Keysan
   openalex: W4285280572
@@ -862,6 +979,19 @@
   pis:
   - Ozan Keysan
   openalex: W4293080601
+- title: Active fault detection using time and frequency diagnostic features for electrical machine
+  authors: M. El‐Dalahmeh, M. Al‐Greer, A. Demirel, <b>O. Keysan</b>
+  venue: IET conference proceedings.
+  kind: conference
+  year: 2022
+  date: '2022-07-05'
+  doi: 10.1049/icp.2022.1084
+  url: https://doi.org/10.1049/icp.2022.1084
+  pdf: https://ieeexplore.ieee.org/document/9868688
+  cites: 1
+  pis:
+  - Ozan Keysan
+  openalex: W4293095310
 - title: A Modular Inductive Power Transfer System for Synchronous Machine Field Excitation
   authors: O. Altun, E. Ayaz, H. Polat, <b>O. Keysan</b>
   venue: 2022 Wireless Power Week (WPW)
@@ -875,6 +1005,19 @@
   pis:
   - Ozan Keysan
   openalex: W4299124685
+- title: Influence of Gas Insulated Switchgear Configuration Components on UHF PD Signals
+  authors: R. Rostaminia, M. Vakilian, <b>K. Firuzi</b>
+  venue: Journal of Applied Research in Electrical Engineering
+  kind: journal
+  year: 2022
+  date: '2022-07-01'
+  doi: 10.22055/jaree.2021.39436.1039
+  url: https://doi.org/10.22055/jaree.2021.39436.1039
+  pdf: https://doaj.org/article/424c1c937a5241beadd525981b0b91aa
+  cites: 0
+  pis:
+  - Keyvan Firuzi
+  openalex: W7171314274
 - title: Plug-in electric vehicle load modeling for charging scheduling strategies in microgrids
   authors: İ. Güzel, <b>M. Göl</b>
   venue: Sustainable Energy Grids and Networks
@@ -884,7 +1027,7 @@
   doi: 10.1016/j.segan.2022.100819
   url: https://doi.org/10.1016/j.segan.2022.100819
   pdf: https://hdl.handle.net/11511/99121
-  cites: 16
+  cites: 18
   pis:
   - Murat Göl
   openalex: W4283394983
@@ -897,7 +1040,7 @@
   doi: 10.1109/jestie.2022.3182592
   url: https://doi.org/10.1109/jestie.2022.3182592
   pdf: null
-  cites: 10
+  cites: 11
   pis:
   - Ozan Keysan
   openalex: W4285145146
@@ -910,7 +1053,7 @@
   doi: 10.1016/j.epsr.2022.107911
   url: https://doi.org/10.1016/j.epsr.2022.107911
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85126369124&origin=inward
-  cites: 6
+  cites: 8
   pis:
   - Murat Göl
   openalex: W4220945987
@@ -923,7 +1066,7 @@
   doi: 10.1109/tps.2022.3140224
   url: https://doi.org/10.1109/tps.2022.3140224
   pdf: https://hdl.handle.net/11511/95345
-  cites: 8
+  cites: 6
   pis:
   - Ozan Keysan
   openalex: W4205124392
@@ -936,7 +1079,7 @@
   doi: null
   url: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85141618959&origin=inward
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85141618959&origin=inward
-  cites: 0
+  cites: 3
   pis:
   - İlker Şahin
   openalex: W7162478724
@@ -961,8 +1104,8 @@
   date: '2021-12-12'
   doi: 10.1109/ppc40517.2021.9733121
   url: https://doi.org/10.1109/ppc40517.2021.9733121
-  pdf: https://hdl.handle.net/11511/99695
-  cites: 5
+  pdf: https://avesis.metu.edu.tr/publication/details/1bd1dbf6-41ba-4b31-a979-3a58448ce287/oai
+  cites: 10
   pis:
   - Ozan Keysan
   openalex: W4226040119
@@ -975,7 +1118,7 @@
   doi: 10.1109/tpwrs.2021.3130076
   url: https://doi.org/10.1109/tpwrs.2021.3130076
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85120046176&origin=inward
-  cites: 13
+  cites: 15
   pis:
   - Murat Göl
   openalex: W3217168628
@@ -988,7 +1131,7 @@
   doi: 10.3390/en14217381
   url: https://doi.org/10.3390/en14217381
   pdf: https://www.mdpi.com/1996-1073/14/21/7381/pdf?version=1636364672
-  cites: 10
+  cites: 14
   pis:
   - Ozan Keysan
   - Murat Göl
@@ -1002,7 +1145,7 @@
   doi: 10.1109/isgteurope52324.2021.9640048
   url: https://doi.org/10.1109/isgteurope52324.2021.9640048
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85123938483&origin=inward
-  cites: 4
+  cites: 3
   pis:
   - Murat Göl
   openalex: W4200360510
@@ -1028,7 +1171,7 @@
   doi: 10.1049/elp2.12136
   url: https://doi.org/10.1049/elp2.12136
   pdf: null
-  cites: 1
+  cites: 2
   pis:
   - Ozan Keysan
   openalex: W3200734102
@@ -1041,7 +1184,7 @@
   doi: 10.1109/sest50973.2021.9543261
   url: https://doi.org/10.1109/sest50973.2021.9543261
   pdf: https://hdl.handle.net/11511/94938
-  cites: 4
+  cites: 6
   pis:
   - Murat Göl
   openalex: W3202882771
@@ -1067,7 +1210,7 @@
   doi: 10.1007/s12667-021-00441-z
   url: https://doi.org/10.1007/s12667-021-00441-z
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85109158273&origin=inward
-  cites: 5
+  cites: 7
   pis:
   - Ozan Keysan
   openalex: W3174801047
@@ -1093,7 +1236,7 @@
   doi: 10.3390/en14102867
   url: https://doi.org/10.3390/en14102867
   pdf: https://www.mdpi.com/1996-1073/14/10/2867/pdf?version=1621320446
-  cites: 8
+  cites: 9
   pis:
   - Ozan Keysan
   openalex: W3160187185
@@ -1106,7 +1249,7 @@
   doi: 10.1109/jestpe.2021.3074888
   url: https://doi.org/10.1109/jestpe.2021.3074888
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85104641295&origin=inward
-  cites: 13
+  cites: 12
   pis:
   - Ozan Keysan
   openalex: W3090416819
@@ -1119,7 +1262,7 @@
   doi: 10.1109/tps.2021.3067105
   url: https://doi.org/10.1109/tps.2021.3067105
   pdf: https://doi.org/10.36227/techrxiv.13150886
-  cites: 22
+  cites: 26
   pis:
   - Ozan Keysan
   openalex: W3097670785
@@ -1131,8 +1274,8 @@
   date: '2021-02-25'
   doi: 10.1109/jestpe.2021.3052611
   url: https://doi.org/10.1109/jestpe.2021.3052611
-  pdf: https://figshare.com/articles/journal_contribution/Layout_Based_Ultra-Fast_Short-Circuit_ProtectionTechnique_for_Parallel_Connected_GaN_HEMTs/12283685
-  cites: 21
+  pdf: https://ieeexplore.ieee.org/abstract/document/9328269
+  cites: 23
   pis:
   - Ozan Keysan
   openalex: W3135337547
@@ -1145,7 +1288,7 @@
   doi: 10.1049/elp2.12034
   url: https://doi.org/10.1049/elp2.12034
   pdf: null
-  cites: 12
+  cites: 14
   pis:
   - Ozan Keysan
   openalex: W3130938213
@@ -1184,7 +1327,7 @@
   doi: 10.1109/tec.2020.3048071
   url: https://doi.org/10.1109/tec.2020.3048071
   pdf: https://ieeexplore.ieee.org/document/9310277
-  cites: 36
+  cites: 40
   pis:
   - İlker Şahin
   - Ozan Keysan
@@ -1198,7 +1341,7 @@
   doi: 10.1049/iet-epa.2020.0622
   url: https://doi.org/10.1049/iet-epa.2020.0622
   pdf: https://hdl.handle.net/11511/89162
-  cites: 21
+  cites: 29
   pis:
   - Ozan Keysan
   openalex: W3132297350
@@ -1237,7 +1380,7 @@
   doi: 10.1109/isgt-europe47291.2020.9248871
   url: https://doi.org/10.1109/isgt-europe47291.2020.9248871
   pdf: https://arxiv.org/pdf/2001.02157
-  cites: 6
+  cites: 7
   pis:
   - Murat Göl
   openalex: W2999327360
@@ -1263,7 +1406,7 @@
   doi: 10.1049/iet-pel.2019.1411
   url: https://doi.org/10.1049/iet-pel.2019.1411
   pdf: https://hdl.handle.net/11511/69105
-  cites: 17
+  cites: 22
   pis:
   - Ozan Keysan
   openalex: W3083518656
@@ -1289,7 +1432,7 @@
   doi: 10.23919/epe20ecceeurope43536.2020.9215739
   url: https://doi.org/10.23919/epe20ecceeurope43536.2020.9215739
   pdf: null
-  cites: 13
+  cites: 12
   pis:
   - İlker Şahin
   - Ozan Keysan
@@ -1303,7 +1446,7 @@
   doi: 10.1109/tps.2020.3016930
   url: https://doi.org/10.1109/tps.2020.3016930
   pdf: https://research.tue.nl/en/publications/6dea023e-898e-4974-9d0c-ada6eaf1dc1f
-  cites: 28
+  cites: 31
   pis:
   - Ozan Keysan
   openalex: W3082152629
@@ -1316,7 +1459,7 @@
   doi: 10.1109/icem49940.2020.9271058
   url: https://doi.org/10.1109/icem49940.2020.9271058
   pdf: https://hdl.handle.net/11511/88478
-  cites: 14
+  cites: 18
   pis:
   - Ozan Keysan
   openalex: W3106998247
@@ -1329,7 +1472,7 @@
   doi: 10.1109/icem49940.2020.9270739
   url: https://doi.org/10.1109/icem49940.2020.9270739
   pdf: https://ieeexplore.ieee.org/document/9270739/
-  cites: 3
+  cites: 5
   pis:
   - Ozan Keysan
   openalex: W3109265827
@@ -1342,7 +1485,7 @@
   doi: 10.1109/icem49940.2020.9270853
   url: https://doi.org/10.1109/icem49940.2020.9270853
   pdf: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85098627002&origin=inward
-  cites: 9
+  cites: 12
   pis:
   - İlker Şahin
   - Ozan Keysan
@@ -1356,7 +1499,7 @@
   doi: 10.1109/pesgm41954.2020.9281815
   url: https://doi.org/10.1109/pesgm41954.2020.9281815
   pdf: https://arxiv.org/pdf/1911.03317
-  cites: 6
+  cites: 7
   pis:
   - Murat Göl
   openalex: W2988706547
@@ -1369,7 +1512,7 @@
   doi: 10.1109/tps.2020.2993785
   url: https://doi.org/10.1109/tps.2020.2993785
   pdf: https://research.tue.nl/en/publications/c929d371-1d89-4cf3-9c55-531051718b79
-  cites: 21
+  cites: 22
   pis:
   - Ozan Keysan
   openalex: W3031753024
@@ -1382,7 +1525,7 @@
   doi: 10.1109/tie.2020.2996132
   url: https://doi.org/10.1109/tie.2020.2996132
   pdf: https://hdl.handle.net/11511/90140
-  cites: 12
+  cites: 15
   pis:
   - Ozan Keysan
   openalex: W3031963677
@@ -1395,7 +1538,7 @@
   doi: 10.3390/app10093252
   url: https://doi.org/10.3390/app10093252
   pdf: https://www.mdpi.com/2076-3417/10/9/3252/pdf?version=1588993126
-  cites: 6
+  cites: 7
   pis:
   - Murat Göl
   openalex: W3022851504
@@ -1404,11 +1547,11 @@
   venue: IET Generation Transmission & Distribution
   kind: journal
   year: 2020
-  date: '2020-03-27'
+  date: '2020-05-04'
   doi: 10.1049/iet-gtd.2019.1545
   url: https://doi.org/10.1049/iet-gtd.2019.1545
   pdf: https://hdl.handle.net/11511/48134
-  cites: 5
+  cites: 9
   pis:
   - Murat Göl
   openalex: W3013084094
@@ -1431,10 +1574,10 @@
   kind: journal
   year: 2020
   date: '2020-01-01'
-  doi: 10.35833/mpce.2018.000804
-  url: https://doi.org/10.35833/mpce.2018.000804
-  pdf: null
-  cites: 23
+  doi: 10.35833/mpce.2019.000804
+  url: https://doi.org/10.35833/mpce.2019.000804
+  pdf: https://ieeexplore.ieee.org/ielx7/8685265/9042930/09042931.pdf
+  cites: 27
   pis:
   - Murat Göl
   openalex: W4292196041
@@ -1447,7 +1590,7 @@
   doi: 10.1109/ecce.2019.8913081
   url: https://doi.org/10.1109/ecce.2019.8913081
   pdf: https://hdl.handle.net/11511/42824
-  cites: 15
+  cites: 18
   pis:
   - Ozan Keysan
   openalex: W2989817610
@@ -1474,7 +1617,7 @@
   doi: 10.1109/isgteurope.2019.8905675
   url: https://doi.org/10.1109/isgteurope.2019.8905675
   pdf: https://arxiv.org/pdf/1911.05389
-  cites: 11
+  cites: 13
   pis:
   - Murat Göl
   openalex: W2983800761
@@ -1526,7 +1669,7 @@
   doi: 10.1049/joe.2018.9321
   url: https://doi.org/10.1049/joe.2018.9321
   pdf: null
-  cites: 8
+  cites: 9
   pis:
   - Ozan Keysan
   openalex: W2949440077
@@ -1552,7 +1695,7 @@
   doi: 10.1109/ptc.2019.8810946
   url: https://doi.org/10.1109/ptc.2019.8810946
   pdf: https://hdl.handle.net/11511/36179
-  cites: 6
+  cites: 8
   pis:
   - Murat Göl
   openalex: W2970520804
@@ -1565,7 +1708,7 @@
   doi: 10.1109/ptc.2019.8810598
   url: https://doi.org/10.1109/ptc.2019.8810598
   pdf: https://hdl.handle.net/11511/37410
-  cites: 6
+  cites: 8
   pis:
   - Murat Göl
   openalex: W2970033419
@@ -1578,7 +1721,7 @@
   doi: 10.1109/tps.2019.2916220
   url: https://doi.org/10.1109/tps.2019.2916220
   pdf: https://research.tue.nl/en/publications/ea06cf1b-1adc-4b91-ad45-a96b59babf88
-  cites: 28
+  cites: 29
   pis:
   - Ozan Keysan
   openalex: W2947430723
@@ -1591,7 +1734,7 @@
   doi: 10.1049/joe.2018.8258
   url: https://doi.org/10.1049/joe.2018.8258
   pdf: null
-  cites: 19
+  cites: 23
   pis:
   - Ozan Keysan
   openalex: W2947127374
@@ -1600,7 +1743,7 @@
   venue: Lecture notes in networks and systems
   kind: conference
   year: 2019
-  date: '2019-04-23'
+  date: '2019-04-24'
   doi: 10.1007/978-3-030-18072-0_34
   url: https://doi.org/10.1007/978-3-030-18072-0_34
   pdf: https://hdl.handle.net/11511/35035
@@ -1631,7 +1774,7 @@
   doi: 10.3906/elk-1802-65
   url: https://doi.org/10.3906/elk-1802-65
   pdf: null
-  cites: 12
+  cites: 13
   pis:
   - Ozan Keysan
   openalex: W2934252004
@@ -1644,10 +1787,23 @@
   doi: 10.3390/en12030447
   url: https://doi.org/10.3390/en12030447
   pdf: https://www.mdpi.com/1996-1073/12/3/447/pdf?version=1549016171
-  cites: 13
+  cites: 17
   pis:
   - Ozan Keysan
   openalex: W2914751023
+- title: New Technologies, Development and Application II
+  authors: H. Bayazit, T. Yildiz, A. Marr, M. Ganji, S. Teimourzadeh, O. B. Tör, S. Özkavaf, Ş. Ertekin, <b>O. Keysan</b>, M. GÖL
+  venue: Middle East Technical University - AVESIS
+  kind: book
+  year: 2019
+  date: '2019-01-01'
+  doi: null
+  url: https://avesis.metu.edu.tr/publication/details/60470881-bc83-41b7-8cdb-f9dc35a562f4/oai
+  pdf: null
+  cites: 0
+  pis:
+  - Ozan Keysan
+  openalex: W7241163402
 - title: Improving the Thermal Performance of Rotary and Linear Air-Cored Permanent Magnet Machines for Direct Drive Wind and Wave Energy Applications
   authors: M. A. Mueller, J. Burchell, Y. C. Chong, <b>O. Keysan</b>, A. McDonald, M. Galbraith, E. J. P. E. Subiabre
   venue: IEEE Transactions on Energy Conversion
@@ -1656,8 +1812,8 @@
   date: '2018-11-14'
   doi: 10.1109/tec.2018.2881340
   url: https://doi.org/10.1109/tec.2018.2881340
-  pdf: https://strathprints.strath.ac.uk/66192/1/Mueller_etal_IEEE_TEC_2018_Improving_the_thermal_performance_of_rotary_and_linear_air_cored_permanent_magnet_machine.pdf
-  cites: 38
+  pdf: https://www.research.ed.ac.uk/en/publications/9971fdd3-1775-4146-b784-94acd87004ea
+  cites: 42
   pis:
   - Ozan Keysan
   openalex: W2901934606
@@ -1670,7 +1826,7 @@
   doi: 10.1109/icrera.2018.8566734
   url: https://doi.org/10.1109/icrera.2018.8566734
   pdf: https://hdl.handle.net/11511/52827
-  cites: 3
+  cites: 4
   pis:
   - Ozan Keysan
   openalex: W2904859157
@@ -1683,7 +1839,7 @@
   doi: 10.1109/isgteurope.2018.8571808
   url: https://doi.org/10.1109/isgteurope.2018.8571808
   pdf: https://hdl.handle.net/11511/32873
-  cites: 3
+  cites: 2
   pis:
   - Murat Göl
   - Ozan Keysan
@@ -1697,7 +1853,7 @@
   doi: 10.1109/isgteurope.2018.8571513
   url: https://doi.org/10.1109/isgteurope.2018.8571513
   pdf: https://hdl.handle.net/11511/39971
-  cites: 13
+  cites: 16
   pis:
   - Murat Göl
   openalex: W2904788180
@@ -1708,9 +1864,9 @@
   year: 2018
   date: '2018-09-20'
   doi: null
-  url: https://dergipark.org.tr/tr/download/article-file/539349
-  pdf: https://hdl.handle.net/11508/27901
-  cites: 0
+  url: https://dergipark.org.tr/en/pub/fumbd/article/461963
+  pdf: https://dergipark.org.tr/en/pub/fumbd/article/461963
+  cites: 1
   pis:
   - Ozan Keysan
   openalex: W2953644265
@@ -1723,7 +1879,7 @@
   doi: 10.1109/upec.2018.8541882
   url: https://doi.org/10.1109/upec.2018.8541882
   pdf: https://hdl.handle.net/11511/43230
-  cites: 2
+  cites: 4
   pis:
   - Murat Göl
   openalex: W2905000663
@@ -1736,7 +1892,7 @@
   doi: null
   url: https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85057069382&origin=inward
   pdf: null
-  cites: 1
+  cites: 2
   pis:
   - Ozan Keysan
   openalex: W2898862174
@@ -1763,7 +1919,7 @@
   doi: 10.1109/icelmach.2018.8506862
   url: https://doi.org/10.1109/icelmach.2018.8506862
   pdf: https://hdl.handle.net/11511/42941
-  cites: 19
+  cites: 20
   pis:
   - Ozan Keysan
   openalex: W2898224109
@@ -1802,7 +1958,7 @@
   doi: 10.1109/upec.2018.8542073
   url: https://doi.org/10.1109/upec.2018.8542073
   pdf: https://hdl.handle.net/11511/40323
-  cites: 0
+  cites: 1
   pis:
   - Murat Göl
   openalex: W2905025820
@@ -1841,10 +1997,23 @@
   doi: 10.1109/epepemc.2018.8521918
   url: https://doi.org/10.1109/epepemc.2018.8521918
   pdf: https://hdl.handle.net/11511/53410
-  cites: 9
+  cites: 10
   pis:
   - Ozan Keysan
   openalex: W2901225144
+- title: Türkiye Elektrik Şebekesinin Alçak Gerilim Sisteminin Fotovoltaik Sistemlerin Varlığında Değerlendirilmesi
+  authors: E. Duymaz, <b>M. Göl</b>
+  venue: Eebbm bilimsel dergisi.
+  kind: journal
+  year: 2018
+  date: '2018-06-30'
+  doi: null
+  url: https://dergipark.org.tr/en/pub/emobd/article/393944
+  pdf: https://dergipark.org.tr/tr/pub/emobd/issue/39771/393944
+  cites: 1
+  pis:
+  - Murat Göl
+  openalex: W2940917266
 - title: Armature Shape Optimization of an Electromagnetic Launcher Including Contact Resistance
   authors: D. Ceylan, M. U. Gudelek, <b>O. Keysan</b>
   venue: IEEE Transactions on Plasma Science
@@ -1854,7 +2023,7 @@
   doi: 10.1109/tps.2018.2845948
   url: https://doi.org/10.1109/tps.2018.2845948
   pdf: https://hdl.handle.net/11511/40264
-  cites: 9
+  cites: 10
   pis:
   - Ozan Keysan
   openalex: W2808733532
@@ -1863,7 +2032,7 @@
   venue: IET Generation Transmission & Distribution
   kind: journal
   year: 2018
-  date: '2018-05-08'
+  date: '2018-06-21'
   doi: 10.1049/iet-gtd.2018.0107
   url: https://doi.org/10.1049/iet-gtd.2018.0107
   pdf: null
@@ -1887,7 +2056,7 @@
   openalex: W2806498809
 - title: Investigation of Turn-on and Turn-off Characteristics
   authors: F. Karakaya, M. Uğur, <b>O. Keysan</b>
-  venue: OpenMETU (Middle East Technical University)
+  venue: Middle East Technical University - AVESIS
   kind: conference
   year: 2018
   date: '2018-01-01'
@@ -1920,10 +2089,49 @@
   doi: 10.1109/tpwrs.2017.2771618
   url: https://doi.org/10.1109/tpwrs.2017.2771618
   pdf: https://hdl.handle.net/11511/47430
-  cites: 14
+  cites: 15
   pis:
   - Murat Göl
   openalex: W2810421468
+- title: Numerical Analysis of Temperature Distribution of Superconducting Coil Stack
+  authors: B. Bak, F. İnanır, <b>O. Keysan</b>, Ş. YILDIZ
+  venue: Yildiz Technical University - AVESIS
+  kind: conference
+  year: 2017
+  date: '2017-11-02'
+  doi: null
+  url: https://avesis.yildiz.edu.tr/publication/details/c82ed25f-74ad-4e4f-a368-2ee6b49bbc47/oai
+  pdf: null
+  cites: 0
+  pis:
+  - Ozan Keysan
+  openalex: W7111532920
+- title: Design of an Integrated Modular Motor Drive System
+  authors: M. Uğur, <b>O. Keysan</b>
+  venue: OpenMETU (Middle East Technical University)
+  kind: conference
+  year: 2017
+  date: '2017-10-25'
+  doi: null
+  url: https://hdl.handle.net/11511/82957
+  pdf: null
+  cites: 0
+  pis:
+  - Ozan Keysan
+  openalex: W7110705961
+- title: Enerji Depolama Sistemlerinin Farklı Kullanım Zamanlarının Elektrik Sistemine Olan Etkisi
+  authors: M. E. Sezgin, M. U. Güdelek, C. R. Çırak, <b>M. Göl</b>, E. Arın
+  venue: Fırat Üniversitesi Mühendislik Bilimleri Dergisi
+  kind: journal
+  year: 2017
+  date: '2017-10-01'
+  doi: null
+  url: https://dergipark.org.tr/tr/pub/fumbd/issue/39229/461961
+  pdf: https://dergipark.org.tr/tr/download/article-file/539347
+  cites: 2
+  pis:
+  - Murat Göl
+  openalex: W2907010891
 - title: Medium-term electricity demand forecasting based on MARS
   authors: E. İlseven, <b>M. Göl</b>
   venue: IEEE PES Innovative Smart Grid Technologies Europe
@@ -1933,7 +2141,7 @@
   doi: 10.1109/isgteurope.2017.8260124
   url: https://doi.org/10.1109/isgteurope.2017.8260124
   pdf: https://hdl.handle.net/11511/55240
-  cites: 13
+  cites: 17
   pis:
   - Murat Göl
   openalex: W2782679503
@@ -1959,20 +2167,20 @@
   doi: 10.1109/tpwrs.2017.2720626
   url: https://doi.org/10.1109/tpwrs.2017.2720626
   pdf: https://hdl.handle.net/11511/48091
-  cites: 17
+  cites: 21
   pis:
   - Murat Göl
   openalex: W2724465523
 - title: Voltage variation model for DC catenary line of a subway system
   authors: M. E. Sezgin, <b>M. Göl</b>
-  venue: null
+  venue: IEEE Conference Proceedings
   kind: conference
   year: 2017
   date: '2017-06-01'
   doi: 10.1109/ptc.2017.7980898
   url: https://doi.org/10.1109/ptc.2017.7980898
   pdf: https://hdl.handle.net/11511/45994
-  cites: 4
+  cites: 5
   pis:
   - Murat Göl
   openalex: W2738169445
@@ -1985,7 +2193,7 @@
   doi: 10.1109/rast.2017.8002927
   url: https://doi.org/10.1109/rast.2017.8002927
   pdf: https://hdl.handle.net/11511/54671
-  cites: 5
+  cites: 6
   pis:
   - İlker Şahin
   openalex: W2743917086
@@ -1998,7 +2206,7 @@
   doi: 10.1109/isie.2017.8001258
   url: https://doi.org/10.1109/isie.2017.8001258
   pdf: https://hdl.handle.net/11511/53720
-  cites: 30
+  cites: 31
   pis:
   - Ozan Keysan
   openalex: W2744092969
@@ -2028,6 +2236,19 @@
   pis:
   - Murat Göl
   openalex: W2732433076
+- title: Experimental Space Radiation, Radiation Effects and Irradiation Tests
+  authors: A. Avaroğlu, A. Gençer, B. BARAN, D. Veske, G. K. BAŞLAR, M. B. Demirköz, M. Yiǧitoǧlu, P. Uslu, S. Akçelik, M. AYDIN, U. KILIÇ, E. Özipek, R. Uzel, <b>İ. Şahin</b>, et al.
+  venue: Karadeniz Technical University - AVESIS
+  kind: conference
+  year: 2017
+  date: '2017-04-06'
+  doi: null
+  url: https://avesis.ktu.edu.tr/publication/details/f183e7c5-1857-4ded-ac9f-ef2fdebfd5f5/oai
+  pdf: null
+  cites: 0
+  pis:
+  - İlker Şahin
+  openalex: W7240902930
 - title: Robust local parameter estimator based on least absolute value estimator
   authors: V. ÖZDEMİR, <b>M. Göl</b>
   venue: TURKISH JOURNAL OF ELECTRICAL ENGINEERING & COMPUTER SCIENCES
@@ -2042,8 +2263,8 @@
   - Murat Göl
   openalex: W2745223452
 - title: Preliminary Test Setup of the Metu Defocusing Beam Line, an Irradiation Test Facility in Turkey
-  authors: A. Gençer, S. Akçelik, A. Avaroğlu, M. S. Aydın, K. B. Gamze, B. Baran, B. M. Demirköz, I. Efthymiopoulos, U. Kılıç, A. Milanese, E. Özipek, <b>İ. Şahin</b>, et al.
-  venue: JACOW
+  authors: A. Gençer, S. Akçelik, A. Avaroğlu, M. S. Aydin, K. B. Gamze, B. Baran, B. M. Demirköz, I. Efthymiopoulos, U. Kılıç, A. Milanese, E. Özipek, <b>İ. Şahin</b>, et al.
+  venue: 8th Int. Particle Accelerator Conf. (IPAC'17), Copenhagen, Denmark, 14â“19 May, 2017
   kind: conference
   year: 2017
   date: '2017-01-01'
@@ -2054,6 +2275,58 @@
   pis:
   - İlker Şahin
   openalex: W2763494275
+- title: Optimizing the Efficiency in AC Energy Transfer via a Stack of Four Coils Made of 2G HTS Tapes
+  authors: M. ERDOĞAN, A. Çiçek, Ş. YILDIZ, S. Tunç, F. İnanır, <b>O. Keysan</b>
+  venue: Middle East Technical University - AVESIS
+  kind: conference
+  year: 2016
+  date: '2016-12-24'
+  doi: null
+  url: https://avesis.metu.edu.tr/publication/details/5478f5ce-ddca-462e-beb1-519361a0fc4a/oai
+  pdf: null
+  cites: 0
+  pis:
+  - Ozan Keysan
+  openalex: W7241484327
+- title: Finite Element Analysis of Simultaneous Electromagnetic and Heat Transfer Equations in HTS Coil
+  authors: S. Tunç, E. Muzaffer, Y. Şükrü, Ç. Ahmet, <b>O. Keysan</b>, İ. Fedai
+  venue: OpenMETU (Middle East Technical University)
+  kind: conference
+  year: 2016
+  date: '2016-12-24'
+  doi: null
+  url: https://hdl.handle.net/11511/70549
+  pdf: null
+  cites: 0
+  pis:
+  - Ozan Keysan
+  openalex: W7110673488
+- title: Optimization of Magnetization Losses forSuperconducting Coil Stacks Used in Large WindTurbines Generators
+  authors: <b>O. Keysan</b>, F. İnanır, M. Erdoğan, Ş. YILDIZ, S. Tunç, A. Çiçek
+  venue: Yildiz Technical University - AVESIS
+  kind: conference
+  year: 2016
+  date: '2016-12-23'
+  doi: null
+  url: https://avesis.yildiz.edu.tr/publication/details/e52c6563-d3b7-4449-8874-4aa6914978a0/oai
+  pdf: null
+  cites: 0
+  pis:
+  - Ozan Keysan
+  openalex: W7239625387
+- title: Defocusing Beamline and Irradiation Facility for Space Application
+  authors: S. U. Duran, M. S. Aydin, M. Yiǧitoǧlu, R. Uzel, S. Akçelik, U. Kılıç, A. Gençer, B. BARAN, D. Veske, E. Özipek, G. K. BAŞLAR, A. Avaroğlu, <b>İ. Şahin</b>, et al.
+  venue: Karadeniz Technical University - AVESIS
+  kind: conference
+  year: 2016
+  date: '2016-10-13'
+  doi: null
+  url: https://avesis.ktu.edu.tr/publication/details/7d1ea013-60c6-456a-8e9c-90c13743b374/oai
+  pdf: null
+  cites: 0
+  pis:
+  - İlker Şahin
+  openalex: W7240747831
 - title: Binary integer programming based PMU placement in the presence of conventional measurements
   authors: E. Bulut, <b>M. Göl</b>
   venue: IEEE PES Innovative Smart Grid Technologies Europe
@@ -2076,7 +2349,7 @@
   doi: 10.1109/isgt.2016.7781178
   url: https://doi.org/10.1109/isgt.2016.7781178
   pdf: https://hdl.handle.net/11511/43908
-  cites: 9
+  cites: 12
   pis:
   - Murat Göl
   openalex: W2562726103
@@ -2101,8 +2374,8 @@
   date: '2016-03-03'
   doi: 10.1088/0953-2048/29/4/044002
   url: https://doi.org/10.1088/0953-2048/29/4/044002
-  pdf: https://hdl.handle.net/11511/35964
-  cites: 2
+  pdf: https://www.research.ed.ac.uk/files/23768674/IOP_linear_HTS_paper_2.pdf
+  cites: 3
   pis:
   - Ozan Keysan
   openalex: W2283531919
@@ -2115,7 +2388,7 @@
   doi: 10.1109/tia.2016.2521598
   url: https://doi.org/10.1109/tia.2016.2521598
   pdf: https://hdl.handle.net/11511/41771
-  cites: 25
+  cites: 23
   pis:
   - Murat Göl
   openalex: W2343217128
@@ -2141,10 +2414,36 @@
   doi: 10.1049/cp.2016.0156
   url: https://doi.org/10.1049/cp.2016.0156
   pdf: https://hdl.handle.net/11511/44562
-  cites: 15
+  cites: 17
   pis:
   - Ozan Keysan
   openalex: W2430051675
+- title: Designing and Optimizing of High Field MRI Magnets Composed of 4 Layer Superconducting Coils Made of MgB2 Wire
+  authors: İ. FEDAİ, P. kütükçü, <b>O. Keysan</b>
+  venue: Middle East Technical University - AVESIS
+  kind: conference
+  year: 2015
+  date: '2015-10-01'
+  doi: null
+  url: https://avesis.metu.edu.tr/publication/details/ee12d1b2-7feb-4b10-bafb-6c99518477aa/oai
+  pdf: null
+  cites: 0
+  pis:
+  - Ozan Keysan
+  openalex: W7110653322
+- title: How electrical machine and drivetrain design can influence Offshore Wind Cost of Energy
+  authors: A. McDONALD, <b>O. Keysan</b>
+  venue: Middle East Technical University - AVESIS
+  kind: conference
+  year: 2015
+  date: '2015-07-07'
+  doi: null
+  url: https://avesis.metu.edu.tr/publication/details/da1a431f-4448-4fc3-812a-b06ebcffe2ad/oai
+  pdf: null
+  cites: 1
+  pis:
+  - Ozan Keysan
+  openalex: W7110658243
 - title: A robust parameter estimation method based on LAV estimator
   authors: V. Ozdemir, <b>M. Göl</b>
   venue: Modern Electric Power Systems
@@ -2154,7 +2453,7 @@
   doi: 10.1109/meps.2015.7477163
   url: https://doi.org/10.1109/meps.2015.7477163
   pdf: https://hdl.handle.net/11511/53626
-  cites: 2
+  cites: 4
   pis:
   - Murat Göl
   openalex: W2418987822
@@ -2167,7 +2466,7 @@
   doi: 10.1109/ptc.2015.7232283
   url: https://doi.org/10.1109/ptc.2015.7232283
   pdf: https://hdl.handle.net/11511/47842
-  cites: 41
+  cites: 51
   pis:
   - Murat Göl
   openalex: W1576543922
@@ -2180,7 +2479,7 @@
   doi: 10.1109/siu.2015.7130274
   url: https://doi.org/10.1109/siu.2015.7130274
   pdf: https://hdl.handle.net/11511/35431
-  cites: 4
+  cites: 6
   pis:
   - Murat Göl
   openalex: W2314775568
@@ -2193,7 +2492,7 @@
   doi: 10.1109/isgteurope.2014.7028797
   url: https://doi.org/10.1109/isgteurope.2014.7028797
   pdf: https://hdl.handle.net/11511/69481
-  cites: 18
+  cites: 22
   pis:
   - Murat Göl
   openalex: W1977560359
@@ -2223,3 +2522,29 @@
   pis:
   - İlker Şahin
   openalex: W2058137762
+- title: Electrical Drives for Direct Drive Renewable Energy Systems
+  authors: <b>O. Keysan</b>
+  venue: Middle East Technical University - AVESIS
+  kind: book
+  year: 2013
+  date: '2013-07-01'
+  doi: null
+  url: https://avesis.metu.edu.tr/publication/details/8ec08d0c-5422-4c57-86f7-98aeca8688b8/oai
+  pdf: null
+  cites: 0
+  pis:
+  - Ozan Keysan
+  openalex: W7241292735
+- title: Evaluation of inductance measurement methods for PM machines
+  authors: H. B. Ertan, <b>İ. Şahin</b>
+  venue: International Conference on Electrical Machines (ICEM)
+  kind: conference
+  year: 2012
+  date: '2012-09-01'
+  doi: 10.1109/icelmach.2012.6350105
+  url: https://doi.org/10.1109/icelmach.2012.6350105
+  pdf: https://hdl.handle.net/11511/53583
+  cites: 24
+  pis:
+  - İlker Şahin
+  openalex: W1986699910
