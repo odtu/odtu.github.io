@@ -13,7 +13,15 @@
 	  <ul class="nav navbar-nav navbar-right">
 		<li><a href="{{ site.url }}{{ site.baseurl }}/">Home</a></li>
 		<li><a href="{{ site.url }}{{ site.baseurl }}/team">Team</a></li>
-		<li><a href="https://avesis.metu.edu.tr/researchteamsite/powerlab/projects" target="_blank">Projects</a></li>
+		<li class="dropdown">
+		  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Research <span class="caret"></span></a>
+		  <ul class="dropdown-menu">
+		  {%- for t in site.data.lab.topics %}
+			<li><a href="{{ site.url }}{{ site.baseurl }}{{ t.link }}">{{ t.name }}</a></li>
+		  {%- endfor %}
+		  </ul>
+		</li>
+		<li><a href="{{ site.url }}{{ site.baseurl }}/projects/">Projects</a></li>
 		<li><a href="{{ site.url }}{{ site.baseurl }}/publications">Publications</a></li>
     		<li><a href="{{ site.url }}{{ site.baseurl }}/contactus">Contact Us</a></li>
 		<li><a href="{{ site.url }}{{ site.baseurl }}/pictures">Photos</a></li>

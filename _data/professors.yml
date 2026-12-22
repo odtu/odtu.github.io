@@ -1,5 +1,6 @@
 
 - name: Keyvan Firuzi
+  areas: [high-voltage]
   scholar: https://scholar.google.com/citations?user=eFnkCSwAAAAJ
   orcid: 0000-0002-2791-3606
   photo: Keyvan-Firuzi.jpg
@@ -13,6 +14,7 @@
   education3: PhD, Sharif University of Technology, 2019
   
 - name: Murat Göl
+  areas: [smart-grids, renewable-energy, power-quality]
   scholar: https://scholar.google.com/citations?user=iTfkN4oAAAAJ
   orcid: 0000-0002-2523-1169
   photo: murat_gol_2026.jpg
@@ -26,11 +28,12 @@
   education3: PhD, Northeastern University, USA, 2014
 
 - name: Ozan Keysan
+  areas: [electrical-machines, power-electronics, renewable-energy, smart-grids]
   scholar: https://scholar.google.com/citations?user=dzuKyxwAAAAJ
   orcid: 0000-0002-6311-7906
   link: https://keysan.me
   photo: ozan_keysan_hd.jpg
-  info: Associate Professor
+  info: Professor
   ofis: C-113
   tel: 210 7586
   mail: keysan@metu.edu.tr
@@ -40,6 +43,7 @@
   education3: PhD, University of Edinburgh, UK, 2013
 
 - name: İlker Şahin
+  areas: [power-electronics]
   scholar: https://scholar.google.com/citations?user=IdzQZloAAAAJ
   orcid: 0000-0003-3085-8828
   photo: ilker_sahin_square.jpg

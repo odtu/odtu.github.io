@@ -2,19 +2,14 @@
 layout: default
 ---
 {%- comment -%}
-  The scrolling story (video, 3D scenes, work) comes from _includes/home_story.html through the default layout.
-  This part is the information below it: about, researchers, publications, photos.
+  The lab photo with the topics comes from _includes/home_lab.html through the default layout.
+  This part is the information below it: about and latest publications side by side, then photos.
 {%- endcomment -%}
 <div class="home-info">
-  <section id="homeid" class="home-about">
+  <section class="home-top">
+	<div id="about" class="home-about">
 	{{ content }}
-  </section>
-  <section>
-	<h2>Researchers</h2>
-	{% include member_cards.html members=site.data.professors compact=true %}
-	<p><a href="{{ site.baseurl }}/team">Meet the whole team &rarr;</a></p>
-  </section>
-  <section>
+	</div>
 	{% include latest_publications.html %}
   </section>
   <section>

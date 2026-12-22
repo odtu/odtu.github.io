@@ -12,6 +12,8 @@ description: > # this means to ignore newlines until "baseurl:" METU PowerLab Re
 
 baseurl: ""
 url: ""
+# Full address of the site, for link previews (WhatsApp, LinkedIn). Change it if the site moves.
+share_url: "https://odtu.github.io"
 
 include:
   - .htaccess

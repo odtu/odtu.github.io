@@ -220,6 +220,10 @@ firstp {
 .mb-name a:hover { color: #c0392b; text-decoration: none; }
 .mb-role { color: #c0392b; margin-top: 3px; }
 .mb-topic { font-style: italic; color: #444; margin-top: 6px; line-height: 1.35; }
+.mb-works { margin-top: 5px; font-size: 12px; line-height: 1.4; }
+.mb-works a { color: #444; }
+.mb-works a:hover { color: #c0392b; }
+.mb-works a:not(:last-child)::after { content: ", "; }
 .mb-edu { margin-top: 6px; font-size: 12px; color: #888; line-height: 1.45; }
 .mb-office, .mb-contact { margin-top: 6px; font-size: 12px; color: #888; }
 .mb-contact a { font-size: 13px; }

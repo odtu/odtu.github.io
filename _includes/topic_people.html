@@ -1,0 +1,20 @@
+{%- comment -%}
+  People of a research area or topic. names: a list of names as in _data/professors.yml,
+  team_members.yml, undergraduate.yml or alumni.yml. Current people get a photo, alumni their name.
+{%- endcomment -%}
+{%- assign former = "" | split: "" -%}
+{%- assign staff = site.data.professors | concat: site.data.team_members | concat: site.data.undergraduate -%}
+<section class="topic-people">
+  <h2>People</h2>
+  <ul class="topic-team">
+  {%- for name in include.names %}
+    {%- assign who = staff | where: "name", name | first %}
+    {%- if who %}
+    <li><img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ who.photo }}" alt="" loading="lazy"><b>{{ who.name }}</b><span>{{ who.info | default: "Undergraduate Researcher" }}</span></li>
+    {%- else %}{% assign short = name | split: " (" | first %}{% assign former = former | push: short %}{% endif %}
+  {%- endfor %}
+  </ul>
+  {%- if former.size > 0 %}
+  <p class="topic-former"><b>Former members</b> {{ former | join: ", " }}</p>
+  {%- endif %}
+</section>

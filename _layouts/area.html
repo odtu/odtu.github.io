@@ -1,0 +1,55 @@
+---
+layout: default
+---
+{%- comment -%}
+  A main research area (_pages/area-*.md). Its topics are the pages with "area: <key>" (_pages/research-*.md);
+  people and papers are collected from them, projects from _data/projects.yml.
+{%- endcomment -%}
+{%- assign root = site.url | append: site.baseurl -%}
+{%- assign mine = site.pages | where: "area", page.key | sort: "order" -%}
+{%- assign staff = site.data.professors | concat: site.data.team_members | concat: site.data.undergraduate -%}
+{%- assign everyone = "" | split: "" -%}
+{%- if page.people -%}{%- assign everyone = page.people -%}{%- endif -%}
+{%- assign keys = page.key -%}
+{%- assign dois = "" | split: "" -%}
+{%- for t in mine -%}
+  {%- assign everyone = everyone | concat: t.people -%}
+  {%- assign dois = dois | concat: t.papers -%}
+  {%- assign key = t.permalink | remove: "/research/" | remove: "/" -%}
+  {%- assign keys = keys | append: "," | append: key -%}
+{%- endfor -%}
+{%- comment -%} Professors first, then students, then alumni {%- endcomment -%}
+{%- assign names = "" | split: "" -%}
+{%- if page.people -%}{%- assign names = page.people | first | split: "|" -%}{%- endif -%}
+{%- for who in staff -%}{%- if everyone contains who.name -%}{%- assign one = who.name | split: "|" -%}{%- assign names = names | concat: one -%}{%- endif -%}{%- endfor -%}
+{%- assign names = names | concat: everyone | uniq -%}
+{%- assign keys = keys | split: "," -%}
+<article class="topic">
+  {% include topic_head.html link=page.permalink back="/" back_text="Back to the lab" %}
+  <div class="topic-body">
+    <div class="topic-text">{{ content }}</div>
+    <nav class="topic-more" aria-label="Topics">
+      <h2>Topics</h2>
+      {%- for t in mine %}
+      <a href="{{ root }}{{ t.permalink }}"><b>{{ t.heading }}</b><span>{{ t.lead }}</span></a>
+      {%- endfor %}
+    </nav>
+    {% include topic_people.html names=names %}
+    {% include topic_projects.html keys=keys %}
+    <section class="topic-papers">
+      <h2>Latest publications</h2>
+      {%- assign recent = site.data.publications | sort: "date" | reverse %}
+      {%- assign shown = 0 %}
+      {%- for p in recent %}{% if shown < 6 and p.doi and dois contains p.doi %}
+      {%- assign shown = shown | plus: 1 %}
+      {% include publication.html p=p %}
+      {%- endif %}{% endfor %}
+    </section>
+    <nav class="topic-more" aria-label="Other research areas">
+      <h2>Other research areas</h2>
+      {%- for t in site.data.lab.topics %}{% unless t.link == page.permalink %}
+      <a href="{{ root }}{{ t.link }}"><b>{{ t.name }}</b><span>{{ t.text }}</span></a>
+      {%- endunless %}{% endfor %}
+    </nav>
+  </div>
+</article>

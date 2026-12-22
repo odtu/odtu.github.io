@@ -1,0 +1,196 @@
+# Funded projects, shown on the research pages. Source: the professors' project lists on AVESIS (December 2026);
+# the ones without dates come from the old project page of this site.
+#   from, until: years. A project is active up to the end of its last year, then it moves to the past projects
+#                by itself. Write "until: present" if the end is open. Without "until" it counts as past.
+#   by, from:    can be left out.
+#   people:      who works on it, can be left out. Full names, as on the team page.
+#   topics:      where it is shown: a topic (_pages/research-<topic>.md) or a main area (_pages/area-<area>.md).
+#                A project of a topic also shows on the page of the topic's area.
+- name: "Motor on Board"
+  until: present
+  people: [Ozan Keysan, Kaan Demirkoparan, Ekrem Turan Fırat]
+  topics: [pcb-motors, integrated-motor-drives]
+- name: "Solar photovoltaics for mobility and systems integration (SOLAR-MOVE)"
+  by: "Horizon Europe"
+  from: 2025
+  until: 2029
+  topics: [solar-power]
+- name: "Sustainable resource management: the link between water and electricity"
+  by: "METU BAP"
+  from: 2025
+  until: present
+  topics: [smart-grids]
+- name: "Energy positive homes: technology for construction and renovation (POSIFIT)"
+  by: "European Union"
+  from: 2023
+  until: 2027
+  topics: [smart-grids]
+- name: "Urban planning and design ready for 2030 (UP2030)"
+  by: "European Union"
+  from: 2023
+  until: 2026
+  topics: [smart-grids]
+- name: "Autonomous resource management for critical infrastructure: power, water and transport"
+  by: "TÜBİTAK 1071"
+  from: 2023
+  until: 2026
+  topics: [smart-grids]
+- name: "Condition monitoring of inverter-driven motors with partial discharge measurements"
+  by: "METU BAP"
+  from: 2023
+  until: 2026
+  topics: [partial-discharge]
+- name: "PCB motors for autonomous steering"
+  by: "Industry"
+  from: 2023
+  until: 2025
+  topics: [pcb-motors]
+- name: "125 kW, 1500 V photovoltaic string inverter"
+  by: "TÜBİTAK 1004"
+  from: 2021
+  until: 2025
+  topics: [converters, solar-power]
+- name: "5 kW hybrid photovoltaic inverter with battery storage"
+  by: "TÜBİTAK 1004"
+  from: 2021
+  until: 2025
+  topics: [converters, solar-power]
+- name: "Design and optimization of an electromagnetic launcher"
+  by: "Defense industry"
+  from: 2016
+  until: 2024
+  topics: [electromagnetic-launchers]
+- name: "Design and manufacturing of a hydroelectric generator"
+  by: "Ministry of Energy and Natural Resources"
+  from: 2022
+  until: 2024
+  topics: [generators]
+- name: "6-phase, 4.3 MW induction generator for a wind turbine"
+  by: "Technopark"
+  from: 2021
+  until: 2023
+  topics: [generators]
+- name: "Large-scale integration of offshore wind farms in Turkey (WINDFLAG)"
+  by: "International public funding"
+  from: 2020
+  until: 2023
+  topics: [renewable-energy]
+- name: "Modelling electric vehicle batteries and energy demand for microgrids"
+  by: "TÜBİTAK 1001"
+  from: 2020
+  until: 2023
+  topics: [electric-transport, microgrids]
+- name: "Community-based off-grid microgrid for agriculture (COMSA)"
+  by: "TÜBİTAK and British Council"
+  from: 2020
+  until: 2022
+  topics: [microgrids]
+- name: "1 kW contactless slip ring with silicon carbide"
+  by: "TÜBİTAK 1001"
+  from: 2020
+  until: 2022
+  topics: [contactless-power]
+- name: "Microgrid control and communication device"
+  by: "Technopark"
+  from: 2019
+  until: 2021
+  topics: [microgrids]
+- name: "State estimation algorithm"
+  by: "Industry"
+  from: 2020
+  until: 2021
+  topics: [grid-monitoring]
+- name: "Synchrophasors for more resilient medium-voltage grids"
+  by: "Technopark"
+  from: 2019
+  until: 2021
+  topics: [grid-monitoring]
+- name: "Smart campus feasibility study for METU"
+  by: "US Trade and Development Agency"
+  from: 2017
+  until: 2021
+  topics: [smart-grids]
+- name: "Decision support for restoring earthquake-damaged distribution networks"
+  by: "TÜBİTAK 1001"
+  from: 2018
+  until: 2020
+  topics: [distribution-networks]
+- name: "Permanent magnet assisted synchronous reluctance machine for vehicles"
+  by: "TÜBİTAK 2232"
+  from: 2018
+  until: 2020
+  topics: [electrical-machines]
+- name: "7.5 kW permanent magnet integrated modular motor drive"
+  by: "TÜBİTAK 3501"
+  from: 2017
+  until: 2019
+  topics: [integrated-motor-drives]
+- name: "GaN-based integrated modular motor drive"
+  by: "METU BAP"
+  from: 2017
+  until: 2019
+  topics: [integrated-motor-drives]
+- name: "Load forecasting in the presence of low-voltage solar systems"
+  by: "METU BAP"
+  from: 2018
+  until: 2019
+  topics: [solar-power, demand-and-markets]
+- name: "Optimum placement of phasor measurement units"
+  by: "TÜBİTAK 3501"
+  from: 2015
+  until: 2017
+  topics: [grid-monitoring]
+- name: "Feasibility of generators for wind turbines above 1 MW"
+  by: "Industry"
+  from: 2017
+  until: 2017
+  topics: [generators]
+- name: "Effects of a solar power plant on the Turkish electric system"
+  by: "METU BAP"
+  from: 2016
+  until: 2016
+  topics: [solar-power]
+- name: "Data measurement and monitoring system for power systems"
+  by: "METU BAP"
+  from: 2016
+  until: 2016
+  topics: [grid-monitoring]
+- name: "Modular and fault-tolerant direct-drive generators for wind turbines"
+  by: "TÜBİTAK 2232"
+  from: 2014
+  until: 2016
+  topics: [generators]
+- name: "Superconducting generator topologies and components"
+  by: "TÜBİTAK 2224"
+  from: 2014
+  until: 2016
+  topics: [generators]
+- name: "Rotational eddy current damper"
+  by: "Andar"
+  from: 2016
+  until: 2016
+  topics: [actuators-and-brakes]
+- name: "Permanent magnet servo motor"
+  by: "Andar"
+  from: 2016
+  until: 2016
+  topics: [actuators-and-brakes]
+- name: "Monitoring power quality data of the low-voltage distribution system"
+  by: "TÜBİTAK"
+  from: 2016
+  topics: [voltage-quality]
+- name: "High performance linear servo actuator and PCB motor"
+  by: "ASELSAN"
+  topics: [pcb-motors]
+- name: "Rotary voice coil actuator for gimbal systems"
+  by: "ASELSAN"
+  topics: [actuators-and-brakes]
+- name: "High efficiency multi-level PFC converter"
+  by: "Arçelik"
+  topics: [converters]
+- name: "Local analysis methods for power systems"
+  by: "ASELSAN"
+  topics: [grid-monitoring]
+- name: "Connection criteria for power plants in the distribution system"
+  by: "Enerjisa"
+  topics: [distribution-networks]

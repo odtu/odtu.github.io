@@ -1,0 +1,36 @@
+{%- comment -%}
+  Funded projects from _data/projects.yml, active ones first. keys: a list of topics and areas,
+  or all=true for every project, with links to its topics.
+  A project is active up to the end of its last year.
+{%- endcomment -%}
+{%- assign year = site.time | date: "%Y" | plus: 0 -%}
+{%- capture active %}{% endcapture -%}
+{%- capture past %}{% endcapture -%}
+{%- for p in site.data.projects -%}
+  {%- assign here = include.all | default: false -%}
+  {%- for k in include.keys -%}{%- if p.topics contains k -%}{%- assign here = true -%}{%- endif -%}{%- endfor -%}
+  {%- if here -%}
+    {%- assign last = p.until | default: 0 -%}
+    {%- if last == "present" -%}{%- assign last = 9999 -%}{%- endif -%}
+    {%- capture row -%}
+    <li><b>{{ p.name }}</b>{% if p.by %}<span>{{ p.by }}{% if p.from %}, {{ p.from }}{% if p.until and p.until != p.from %} to {{ p.until }}{% endif %}{% endif %}</span>{% endif %}
+    {%- if p.people %}<span class="project-people">{{ p.people | join: ", " }}</span>{% endif %}
+    {%- if include.all %}<span class="project-topics">
+    {%- for k in p.topics %}{% assign to = k | prepend: "/research/" | append: "/" %}{% assign t = site.pages | where: "permalink", to | first %}<a href="{{ site.url }}{{ site.baseurl }}{{ to }}">{{ t.heading }}</a>{% endfor -%}
+    </span>{% endif %}</li>
+    {%- endcapture -%}
+    {%- if last >= year -%}{%- assign active = active | append: row -%}{%- else -%}{%- assign past = past | append: row -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if active != "" %}
+<section class="topic-projects">
+  <h2>Active projects</h2>
+  <ul>{{ active }}</ul>
+</section>
+{%- endif %}
+{%- if past != "" %}
+<section class="topic-projects">
+  <h2>Past projects</h2>
+  <ul>{{ past }}</ul>
+</section>
+{%- endif %}

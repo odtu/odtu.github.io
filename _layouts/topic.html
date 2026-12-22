@@ -1,0 +1,46 @@
+---
+layout: default
+---
+{%- comment -%}
+  A research topic (_pages/research-*.md) inside a main area (_pages/area-*.md).
+  Text, facts, figures, people and papers come from the page, projects from _data/projects.yml.
+{%- endcomment -%}
+{%- assign root = site.url | append: site.baseurl -%}
+{%- assign area = site.pages | where: "key", page.area | first -%}
+<article class="topic">
+  {% include topic_head.html link=area.permalink back=area.permalink back_text=area.heading %}
+  <div class="topic-body">
+    {%- if page.facts %}
+    <dl class="topic-facts">
+    {%- for f in page.facts %}
+      <div><dt>{{ f.name }}</dt><dd>{{ f.value }}</dd></div>
+    {%- endfor %}
+    </dl>
+    {%- endif %}
+    <div class="topic-text">{{ content }}</div>
+    {%- if page.figures %}
+    <div class="topic-figures">
+    {%- for f in page.figures %}
+      <figure><img src="{{ root }}/images/{{ f.image }}" alt="{{ f.text }}" loading="lazy"><figcaption>{{ f.text }}</figcaption></figure>
+    {%- endfor %}
+    </div>
+    {%- endif %}
+    {% include topic_people.html names=page.people %}
+    {%- assign keys = page.permalink | remove: "/research/" | remove: "/" | split: "," %}
+    {% include topic_projects.html keys=keys %}
+    <section class="topic-papers">
+      <h2>Publications</h2>
+      {%- assign recent = site.data.publications | sort: "date" | reverse %}
+      {%- for p in recent %}{% if p.doi and page.papers contains p.doi %}
+      {% include publication.html p=p %}
+      {%- endif %}{% endfor %}
+    </section>
+    <nav class="topic-more" aria-label="More in {{ area.heading }}">
+      <h2>More in {{ area.heading }}</h2>
+      {%- assign mine = site.pages | where: "area", page.area | sort: "order" %}
+      {%- for t in mine %}{% unless t.permalink == page.permalink %}
+      <a href="{{ root }}{{ t.permalink }}"><b>{{ t.heading }}</b><span>{{ t.lead }}</span></a>
+      {%- endunless %}{% endfor %}
+    </nav>
+  </div>
+</article>

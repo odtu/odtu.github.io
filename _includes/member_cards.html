@@ -4,6 +4,9 @@
     pi       - true for principal researchers (shows e-mail and phone)
     role     - role shown when a member has no "info" (e.g. "Undergraduate Researcher")
     compact  - true to hide education lines (used on the contact page)
+    topics   - true to show what the person works on, with links (used on the team page):
+               the member's "areas" (keys of _pages/area-*.md) if there are any, otherwise the
+               research pages (_pages/research-*.md) that list the person under "people"
   Data fields: name, photo, info, topic, link, mail, ofis, tel, number_educ, education1..N
 {%- endcomment -%}
 <div class="mb-grid{% if include.pi %} mb-pi{% endif %}" markdown="0">
@@ -15,6 +18,17 @@
 {%- assign role = member.info | default: include.role %}
 {%- if role %}<div class="mb-role">{{ role }}</div>{% endif %}
 {%- if member.topic %}<div class="mb-topic">{{ member.topic }}</div>{% endif %}
+{%- if include.topics %}
+{%- capture works %}
+{%- if member.areas %}
+{%- for k in member.areas %}{% assign a = site.pages | where: "key", k | first %}<a href="{{ site.baseurl }}{{ a.permalink }}">{{ a.heading }}</a>{% endfor %}
+{%- else %}
+{%- assign pages = site.pages | where: "layout", "topic" | sort: "heading" %}
+{%- for t in pages %}{% if t.people contains member.name %}<a href="{{ site.baseurl }}{{ t.permalink }}">{{ t.heading }}</a>{% endif %}{% endfor %}
+{%- endif %}
+{%- endcapture %}
+{%- if works contains "<a" %}<div class="mb-works">{{ works }}</div>{% endif %}
+{%- endif %}
 {%- unless include.compact %}
 <div class="mb-edu">
 {%- if member.number_educ %}{% for i in (1..member.number_educ) %}{% assign key = "education" | append: i %}<div>{{ member[key] }}</div>{% endfor %}{% endif %}
