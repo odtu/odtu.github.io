@@ -1,0 +1,36 @@
+# Content of the scrolling story on the home page (_includes/home_story.html).
+
+# 3D scenes, in order. Each one comes apart as the visitor scrolls, then turns to its main part.
+# To add one: write js/models/<model>.js (copy an existing file) and add an entry here.
+#   parts: names in the same order as the parts in the model file
+scenes:
+- model: pcb-motor
+  image: pcb-stator.webp          # surface of the 3D stator, and the picture shown when 3D is not available
+  title: Inside a PCB motor
+  text: Two rotors with magnets turn on either side of a thin stator.
+  parts: [Rotor cover, Rotor back-core, Magnets, PCB stator, Second rotor]
+  detail_title: The windings are a circuit board
+  detail_text: Copper tracks replace wound wire, so the motor is thin, precise and easy to mass produce.
+
+- model: flat-winding-motor
+  image: flat-winding-stator.webp
+  title: A motor with flat windings
+  text: The same axial-flux idea, with a stator made of flat conductors.
+  parts: [Rotor yoke, Magnets, Flat-winding stator, Second rotor]
+  detail_title: Cut, bent and welded
+  detail_text: Conductors are cut from thin plate, bent into shape and welded together to form the stator.
+
+# Full-screen pictures that change like a camera shutter. Files are in images/home/.
+work:
+- media: gan-board.webp
+  title: Power electronics
+  text: Converters and motor drives with fast GaN transistors.
+- media: test-bench.mp4
+  title: Tested on real hardware
+  text: An axial-flux motor running on the test bench.
+- media: rooftop-pv.webp
+  title: Renewable energy
+  text: Solar power, power quality and smart grids.
+- media: machines-lab.webp
+  title: A lab to build in
+  text: Students work on real machines, drives and experiments.

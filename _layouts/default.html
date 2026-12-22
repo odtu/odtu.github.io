@@ -3,9 +3,11 @@
 
   {% include head.html %}
 
-  <body>
+  <body{% if page.layout == 'homelay' %} class="home"{% endif %}>
 
     {% include header.html %}
+
+    {% if page.layout == 'homelay' %}{% include home_story.html %}{% endif %}
 
     <div class="container-fluid">
       <div class="row">
