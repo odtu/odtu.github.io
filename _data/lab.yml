@@ -1,0 +1,44 @@
+# The lab photo that opens the home page (_includes/home_lab.html).
+# Pointing at a bench opens a main research area, a click goes to its page (_pages/area-*.md).
+# The topics inside an area are _pages/research-*.md. The Research menu uses this list too.
+#   area:  corners of the bench in the photo, "x,y x,y ...", on a 2000 x 1328 grid (0,0 is the top left)
+#   pin:   where the name of the area stands in the photo
+#   image: a file under images/ (can be left out)
+title: METU PowerLab
+text: Electrical machines, power electronics, renewable energy and smart grids.
+image: home/machines-lab.webp
+alt: Students working in the electrical machines laboratory, seen from above
+credit: "Photo: Goksel Keysan"
+topics:
+- name: Design of Electrical Machines
+  text: "Motors, generators and actuators, from the first calculation to the test bench."
+  image: techpic/zamazingo1.png
+  link: /research/electrical-machines/
+  area: "690,485 800,485 795,452 832,448 850,530 965,530 975,600 955,785 830,785 822,700 780,728 622,720"
+  pin: "880,610"
+- name: Renewable Energy
+  text: "Wind, hydro and solar power, from the generator to the grid."
+  link: /research/renewable-energy/
+  area: "905,288 1000,288 1008,365 988,400 982,486 916,486 905,400"
+  pin: "955,345"
+- name: Power Electronics
+  text: "Converters and drives with fast transistors and smart control."
+  image: home/gan-board.webp
+  link: /research/power-electronics/
+  area: "140,300 185,210 380,130 445,225 378,272 385,335 280,408 238,342 150,345"
+  pin: "300,235"
+- name: Power Quality
+  text: "Keeping the voltage of the grid clean and steady."
+  link: /research/power-quality/
+  area: "1120,118 1196,115 1252,230 1258,315 1232,330 1230,385 1188,458 1148,270 1122,190"
+  pin: "1195,235"
+- name: Smart Grids
+  text: "Grids that watch themselves, plan ahead and recover from faults."
+  link: /research/smart-grids/
+  area: "85,545 240,445 270,510 415,478 468,600 400,605 235,815 105,705 170,630"
+  pin: "270,610"
+- name: High Voltage
+  text: "Insulation, electrical discharges and plasma."
+  link: /research/high-voltage/
+  area: "1732,608 1888,455 2000,470 2000,890 1955,905"
+  pin: "1850,650"

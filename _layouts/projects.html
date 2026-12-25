@@ -1,0 +1,17 @@
+---
+layout: default
+---
+{%- comment -%} All funded projects (_data/projects.yml), each linked to its research topics. {%- endcomment -%}
+{%- assign bench = site.data.lab.topics | first -%}
+<article class="topic">
+  {% include topic_head.html link=bench.link back="/" back_text="Back to the lab" %}
+  <div class="topic-body projects-page">
+    {% include topic_projects.html all=true %}
+    <nav class="topic-more" aria-label="Research areas">
+      <h2>Research areas</h2>
+      {%- for t in site.data.lab.topics %}
+      <a href="{{ site.url }}{{ site.baseurl }}{{ t.link }}"><b>{{ t.name }}</b><span>{{ t.text }}</span></a>
+      {%- endfor %}
+    </nav>
+  </div>
+</article>

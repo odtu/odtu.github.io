@@ -24,22 +24,22 @@ PowerLab is a research group in the Electrical-Electronics Engineering Departmen
 
 <h2 id="pis">Principal Researchers</h2>
 
-{% include member_cards.html members=site.data.professors pi=true %}
+{% include member_cards.html members=site.data.professors pi=true topics=true %}
 
 <h2 id="phd">PhD Students</h2>
 
 {% assign phd = site.data.team_members | where: "level", "phd" %}
-{% include member_cards.html members=phd %}
+{% include member_cards.html members=phd topics=true %}
 
 <h2 id="msc">MSc Students</h2>
 
 {% assign msc = site.data.team_members | where: "level", "msc" %}
-{% include member_cards.html members=msc %}
+{% include member_cards.html members=msc topics=true %}
 
 {% if site.data.undergraduate.size > 0 %}
 <h2 id="ug">Undergraduate Researchers</h2>
 
-{% include member_cards.html members=site.data.undergraduate role="Undergraduate Researcher" %}
+{% include member_cards.html members=site.data.undergraduate role="Undergraduate Researcher" topics=true %}
 {% endif %}
 
 <h2 id="alumni">Alumni of PowerLab</h2>

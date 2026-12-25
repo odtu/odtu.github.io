@@ -1,0 +1,10 @@
+{%- comment -%} Dark top of a research page: the bench of its area in the lab photo (link: the area's address in _data/lab.yml) {%- endcomment -%}
+{%- assign bench = site.data.lab.topics | where: "link", include.link | first -%}
+{%- assign xy = bench.pin | split: "," -%}
+<header class="topic-head" style="--photo: url('{{ site.url }}{{ site.baseurl }}/images/{{ site.data.lab.image }}'); --x: {{ xy[0] | divided_by: 20.0 }}%; --y: {{ xy[1] | divided_by: 13.28 }}%">
+  <div>
+    <a class="topic-back" href="{{ site.url }}{{ site.baseurl }}{{ include.back }}">&larr; {{ include.back_text }}</a>
+    <h1>{{ page.heading }}</h1>
+    <p>{{ page.lead }}</p>
+  </div>
+</header>

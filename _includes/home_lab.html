@@ -1,0 +1,42 @@
+{%- comment -%}
+  Opening of the home page: a photo of the lab whose benches open topics.
+  Content: _data/lab.yml. Behaviour: js/home-lab.js. Look: _sass/_home.scss.
+  Without JavaScript the photo and the topics show as a normal page.
+{%- endcomment -%}
+{%- assign lab = site.data.lab -%}
+{%- assign root = site.url | append: site.baseurl -%}
+<section id="lab" class="lab" aria-label="{{ lab.title }}">
+  <div class="lab-pan">
+    <div class="lab-room">
+      <div class="lab-view">
+        <img src="{{ root }}/images/{{ lab.image }}" alt="{{ lab.alt }}">
+        <svg viewBox="0 0 2000 1328" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        {%- for t in lab.topics %}
+          <g class="lab-light"><path fill-rule="evenodd" d="M0,0H2000V1328H0Z M{{ t.area }}Z"/><polygon points="{{ t.area }}"/></g>
+        {%- endfor %}
+        </svg>
+      </div>
+      <svg class="lab-areas" viewBox="0 0 2000 1328" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      {%- for t in lab.topics %}
+        <polygon points="{{ t.area }}" data-pin="{{ t.pin }}"/>
+      {%- endfor %}
+      </svg>
+    </div>
+  </div>
+  <div class="lab-title">
+    <h1>{{ lab.title }}</h1>
+    <p>{{ lab.text }}</p>
+    <p class="lab-hint"><span class="for-mouse">Point at a bench to see what we work on.</span><span class="for-touch">Swipe to look around. Tap a bench to see what we work on.</span></p>
+  </div>
+  <div class="lab-topics">
+  {%- for t in lab.topics %}
+    <a class="lab-topic" href="{{ root }}{{ t.link }}">
+      <span class="lab-pin">{{ t.name }}</span>
+      <span class="lab-card">{% if t.image %}<img src="{{ root }}/images/{{ t.image }}" alt="">{% endif %}<b>{{ t.name }}</b><span>{{ t.text }}</span><i>Read more</i></span>
+    </a>
+  {%- endfor %}
+  </div>
+  <small class="lab-credit">{{ lab.credit }}</small>
+  <a class="lab-scroll" href="#about">Scroll down</a>
+</section>
+<script src="{{ root }}/js/home-lab.js"></script>

@@ -10,12 +10,12 @@ permalink: /
 
 PowerLab is a research group in Department of [Electrical and Electronics Engineering](http://eee.metu.edu.tr/) in [METU](https://www.metu.edu.tr/), Ankara. The group is also affiliated with [ODTÜ-GÜNAM](https://odtugunam.org/), [RÜZGEM](http://ruzgem.metu.edu.tr/) and [ROMER](https://romer.metu.edu.tr/). The main research areas of the group are:
 
-- Design of Electrical Machines
-- Renewable Energy
-- Power Electronics
-- Power Quality
-- Smart Grids
-- High Voltage
+- [Design of Electrical Machines](/research/electrical-machines/)
+- [Renewable Energy](/research/renewable-energy/)
+- [Power Electronics](/research/power-electronics/)
+- [Power Quality](/research/power-quality/)
+- [Smart Grids](/research/smart-grids/)
+- [High Voltage](/research/high-voltage/)
 
 <div class="join-box" markdown="0">
   <h4>Join PowerLab</h4>

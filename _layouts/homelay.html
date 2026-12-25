@@ -2,15 +2,17 @@
 layout: default
 ---
 {%- comment -%}
-  Desktop: text (left, top) + gallery (left, below text), publications on the right.
-  Mobile: text -> latest publications -> gallery (DOM order).
+  The lab photo with the topics comes from _includes/home_lab.html through the default layout.
+  This part is the information below it: about and latest publications side by side, then photos.
 {%- endcomment -%}
-  <div id="homeid" class="col-sm-8">
+<div class="home-info">
+  <section class="home-top">
+	<div id="about" class="home-about">
 	{{ content }}
-  </div>
-  <div id="newsid" class="col-sm-4">
+	</div>
 	{% include latest_publications.html %}
-  </div>
-  <div id="home-gallery" class="col-sm-8">
+  </section>
+  <section>
 	{% include home_carousel.html %}
-  </div>
+  </section>
+</div>
