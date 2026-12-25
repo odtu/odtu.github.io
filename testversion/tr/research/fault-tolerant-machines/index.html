@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hataya dayanıklı makineler | METU PowerLab</title>
+  <meta name="description" content="Arızadan sonra çalışmayı sürdüren makineler ve arızayı erken fark eden sürücüler.">
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="METU PowerLab">
+  <meta property="og:title" content="Hataya dayanıklı makineler | METU PowerLab">
+  <meta property="og:description" content="Arızadan sonra çalışmayı sürdüren makineler ve arızayı erken fark eden sürücüler.">
+  <meta property="og:url" content="https://odtu.github.io/testversion/tr/research/fault-tolerant-machines/">
+  <meta property="og:image" content="https://odtu.github.io/testversion/images/share/lab.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="/testversion/css/main.css">
+  <link rel="canonical" href="https://odtu.github.io/testversion/tr/research/fault-tolerant-machines/">
+  <link rel="alternate" hreflang="en" href="https://odtu.github.io/testversion/research/fault-tolerant-machines/">
+  <link rel="alternate" hreflang="tr" href="https://odtu.github.io/testversion/tr/research/fault-tolerant-machines/">
+  <link rel="icon" href="/images/favicon.png">
+</head>
+
+<body data-place="electrical-machines">
+<a class="skip" href="#main">İçeriğe geç</a>
+<div class="stage">
+  <canvas id="world" aria-hidden="true"></canvas>
+  <nav class="tags" aria-label="Map">
+    <a class="tag big" data-place="electrical-machines" href="/testversion/tr/research/electrical-machines/" aria-current="true">Elektrik makineleri</a>
+    <a class="tag big" data-place="renewable-energy" href="/testversion/tr/research/renewable-energy/">Yenilenebilir enerji</a>
+    <a class="tag big" data-place="power-electronics" href="/testversion/tr/research/power-electronics/">Güç elektroniği</a>
+    <a class="tag big" data-place="power-quality" href="/testversion/tr/research/power-quality/">Güç kalitesi</a>
+    <a class="tag big" data-place="smart-grids" href="/testversion/tr/research/smart-grids/">Akıllı şebekeler</a>
+    <a class="tag big" data-place="high-voltage" href="/testversion/tr/research/high-voltage/">Yüksek gerilim</a>
+    <a class="tag" data-place="about" href="/testversion/tr/about/">Hakkımızda</a>
+    <a class="tag" data-place="team" href="/testversion/tr/team/">Ekip</a>
+    <a class="tag" data-place="projects" href="/testversion/tr/projects/">Projeler</a>
+    <a class="tag" data-place="publications" href="/testversion/tr/publications/">Yayınlar</a>
+    <a class="tag" data-place="software" href="/testversion/tr/software/">Araçlar</a>
+    <a class="tag" data-place="industry" href="/testversion/tr/about/#companies">Sanayi</a>
+    <a class="tag" data-place="news" href="/testversion/tr/news/">Haberler</a>
+    <a class="tag" data-place="photos" href="/testversion/tr/pictures/">Fotoğraflar</a>
+    <a class="tag" data-place="contactus" href="/testversion/tr/contactus/">İletişim</a>
+  </nav>
+  <div class="back hang"><a href="/testversion/tr/"><img src="/images/Metu_powerlab.png" width="900" height="160" alt="METU PowerLab"><span>Haritaya dön</span></a><a class="lang" href="/testversion/research/fault-tolerant-machines/" lang="en" hreflang="en">English</a></div>
+</div>
+<main id="main" class="sheet">
+
+<header class="top"><p class="crumb"><a href="/testversion/tr/research/electrical-machines/">Elektrik Makineleri Tasarımı</a></p><h1>Hataya dayanıklı makineler</h1><p>Arızadan sonra çalışmayı sürdüren makineler ve arızayı erken fark eden sürücüler.</p></header>
+<div class="figures" tabindex="0" role="group" aria-label="Görseller">
+  <figure><img src="/images/techpic/fivephase1.png" alt="Beş fazlı eksenel akılı makine modelinin dörtte biri."><figcaption>Beş fazlı eksenel akılı makine modelinin dörtte biri.</figcaption></figure>
+</div>
+<div class="prose"><p>Uçaklarda, araçlarda ve santrallerde bir şey bozulduğunda motor öylece durmamalıdır. Bu sorunun iki tarafında da çalışıyoruz: çalışmayı sürdürebilen makineler ve arızayı büyümeden bulan yöntemler.</p>
+
+<h2 id="üçten-fazla-faz">Üçten fazla faz</h2>
+
+<p>Sıradan üç fazlı bir makine bir fazını kaybedince akımlar dengesizleşir ve tork titrer. Beş fazlı bir makine ise akımlar ayarlanırsa kalan fazlarla hâlâ düzgün ve dengeli bir tork üretebilir.</p>
+
+<p>Beş fazlı eksenel akılı tasarımımızda hava çekirdekli bir stator var; bobinleri örgülü tel yerine dolu alüminyum levhadan yapıldı. Bu, sarımlar arası kısa devre olasılığını çok azaltır ve üretimi kolaylaştırır.</p>
+
+<h2 id="arızayı-erken-bulmak">Arızayı erken bulmak</h2>
+
+<p>Bir sargının birkaç sarımı arasındaki kısa devre başta küçüktür ve zor görülür. Biz bunun izlerini, model öngörülü kontrol ve sinir ağlarıyla sürücünün zaten ölçtüğü sinyallerde arıyoruz; böylece ek algılayıcı gerekmiyor. Büyük bir hidroelektrik jeneratörün rotorunun merkezden kaydığını tespit etmek üzerinde de çalışıyoruz.</p>
+</div>
+<section>
+  <h2>Kişiler</h2>
+  <ul class="faces">
+    <li><img src="/images/teampic/ozan_keysan_hd.jpg" alt="" loading="lazy"><b>Ozan Keysan</b><span>Profesör</span></li>
+    <li><img src="/images/teampic/ilker_sahin_square.jpg" alt="" loading="lazy"><b>İlker Şahin</b><span>Dr. Öğretim Üyesi</span></li>
+    <li><img src="/images/teampic/murat_gol_2026.jpg" alt="" loading="lazy"><b>Murat Göl</b><span>Profesör</span></li>
+  </ul>
+  <p class="quiet">Önceki üyeler: Aykut Demirel, Göksenin Hande Bayazıt, Mesut Uğur</p>
+</section>
+
+
+
+<section>
+  <h2>Yayınlar</h2>
+  <ul class="pubs">
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.55730/1300-0632.4163">Noninvasive condition monitoring for eccentricity fault detection in large hydro generators</a>
+  <span class="pub-authors">A. T. Lemeski, D. Tekgun, <b>O. Keysan</b>, K. Leblebicioğlu, <b>M. Göl</b></span>
+  <span class="pub-venue"><i>TURKISH JOURNAL OF ELECTRICAL ENGINEERING &amp; COMPUTER SCIENCES</i>, 2026, 3 atıf</span>
+</li>
+
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1016/j.measurement.2024.114684">Non-invasive real-time diagnosis of PMSM faults implemented in motor control software for mission critical applications</a>
+  <span class="pub-authors">A. Demirel, <b>O. Keysan</b>, M. El-Dalahmeh, M. Al‐Greer</span>
+  <span class="pub-venue"><i>Measurement</i>, 2024, 14 atıf</span>
+</li>
+
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1016/j.compeleceng.2023.108894">Autonomous fault detection and diagnosis for permanent magnet synchronous motors using combined variational mode decomposition, the Hilbert-Huang transform, and a convolutional neural network</a>
+  <span class="pub-authors">M. El-Dalahmeh, M. Al‐Greer, I. Bashir, M. El‐Dalahmeh, A. Demirel, <b>O. Keysan</b></span>
+  <span class="pub-venue"><i>Computers &amp; Electrical Engineering</i>, 2023, 73 atıf</span>
+</li>
+
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1109/tec.2023.3274052">Neural Networks Detect Inter-Turn Short Circuit Faults Using Inverter Switching Statistics for a Closed-Loop Controlled Motor Drive</a>
+  <span class="pub-authors">M. Ü. Öner, <b>İ. Şahin</b>, <b>O. Keysan</b></span>
+  <span class="pub-venue"><i>IEEE Transactions on Energy Conversion</i>, 2023, 35 atıf, <a href="https://www.techrxiv.org/articles/preprint/Neural_Networks_Detect_Inter-Turn_Short_Circuit_Faults_Using_Inverter_Switching_Statistics/19145444/3/files/40572458.pdf">PDF</a></span>
+</li>
+
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1049/icp.2022.1084">Active fault detection using time and frequency diagnostic features for electrical machine</a>
+  <span class="pub-authors">M. El‐Dalahmeh, M. Al‐Greer, A. Demirel, <b>O. Keysan</b></span>
+  <span class="pub-venue"><i>IET conference proceedings.</i>, 2022, 1 atıf, <a href="https://ieeexplore.ieee.org/document/9868688">PDF</a></span>
+</li>
+
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1109/tec.2020.3048071">Model Predictive Controller Utilized as an Observer for Inter-Turn Short Circuit Detection in Induction Motors</a>
+  <span class="pub-authors"><b>İ. Şahin</b>, <b>O. Keysan</b></span>
+  <span class="pub-venue"><i>IEEE Transactions on Energy Conversion</i>, 2020, 40 atıf, <a href="https://ieeexplore.ieee.org/document/9310277">PDF</a></span>
+</li>
+
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1109/icem49940.2020.9270853">A Simulink Model for the Induction Machine with an Inter-Turn Short Circuit Fault</a>
+  <span class="pub-authors"><b>İ. Şahin</b>, G. H. Bayazıt, <b>O. Keysan</b></span>
+  <span class="pub-venue"><i>International Conference on Electrical Machines (ICEM)</i>, 2020, 12 atıf, <a href="https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85098627002&origin=inward">PDF</a></span>
+</li>
+
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1109/peds44367.2019.8998851">Fault Tolerance Capabilities of Three, Four and Six-Phase Configurations of a 24 Slot Modular PMSM</a>
+  <span class="pub-authors">G. H. Bayazıt, M. Uğur, <b>O. Keysan</b></span>
+  <span class="pub-venue"><i>IEEE International Conference on Power Electronics and Drive Systems (PEDS)</i>, 2019, 2 atıf, <a href="https://hdl.handle.net/11511/51859">PDF</a></span>
+</li>
+
+  </ul>
+</section>
+<nav aria-label="Yakın konular">
+  <h2>Yakın konular</h2>
+  <ul class="tiles">
+    <li><a href="/testversion/tr/research/pcb-motors/"><b>PCB motorlar</b>Sargıları baskı devre kartındaki bakır yollar olan eksenel akılı motorlar.</a></li>
+    <li><a href="/testversion/tr/research/electromagnetic-launchers/"><b>Elektromanyetik fırlatıcılar</b>Barut yerine akım kullanan fırlatıcıların modellenmesi, optimizasyonu ve testleri.</a></li>
+    <li><a href="/testversion/tr/research/flat-windings/"><b>Yassı sargılar</b>Levhadan kesilen, bükülen ve kaynatılan yassı iletkenlerden yapılmış statorlar.</a></li>
+    <li><a href="/testversion/tr/research/actuators-and-brakes/"><b>Eyleyiciler ve frenler</b>Bir yükü döndüren, tutan veya yavaşlatan özel makineler.</a></li>
+  </ul>
+</nav>
+
+<footer class="foot">
+  <nav aria-label="Sayfalar"><a href="/testversion/tr/">Harita</a> <a href="/testversion/tr/about/">Hakkımızda</a> <a href="/testversion/tr/team/">Ekip</a> <a href="/testversion/tr/research/">Araştırma</a> <a href="/testversion/tr/projects/">Projeler</a> <a href="/testversion/tr/publications/">Yayınlar</a> <a href="/testversion/tr/software/">Araçlar</a> <a href="/testversion/tr/news/">Haberler</a> <a href="/testversion/tr/pictures/">Fotoğraflar</a> <a href="/testversion/tr/contactus/">İletişim</a> <a class="lang" href="/testversion/research/fault-tolerant-machines/" lang="en" hreflang="en">English</a></nav>
+  <p>PowerLab, <a href="https://eee.metu.edu.tr/">Elektrik ve Elektronik Mühendisliği</a>, <a href="https://www.metu.edu.tr/">ODTÜ</a>, Ankara. <a href="https://github.com/odtu">GitHub</a>, <a href="https://www.linkedin.com/company/metu-power-lab/">LinkedIn</a>, <a href="https://www.instagram.com/metu_powerlab/">Instagram</a>, <a href="https://mailman.metu.edu.tr/mailman/listinfo/ee-powerlab">e-posta listesi</a></p>
+</footer>
+
+</main>
+<nav class="social" aria-label="Sosyal medya">
+  <a href="https://github.com/odtu" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+  <a href="https://www.linkedin.com/company/metu-power-lab/" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+  <a href="https://www.instagram.com/metu_powerlab/" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1.6" y="1.6" width="20.8" height="20.8" rx="6"/><circle cx="12" cy="12" r="4.9"/><circle cx="18" cy="6" r="1.4" fill="currentColor" stroke="none"/></svg></a>
+</nav>
+
+<script src="/testversion/js/site.js"></script>
+<script src="/testversion/js/world.js"></script>
+</body>
+</html>

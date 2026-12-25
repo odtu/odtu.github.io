@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PCB motorlar | METU PowerLab</title>
+  <meta name="description" content="Sargıları baskı devre kartındaki bakır yollar olan eksenel akılı motorlar.">
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="METU PowerLab">
+  <meta property="og:title" content="PCB motorlar | METU PowerLab">
+  <meta property="og:description" content="Sargıları baskı devre kartındaki bakır yollar olan eksenel akılı motorlar.">
+  <meta property="og:url" content="https://odtu.github.io/testversion/tr/research/pcb-motors/">
+  <meta property="og:image" content="https://odtu.github.io/testversion/images/share/lab.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="/testversion/css/main.css">
+  <link rel="canonical" href="https://odtu.github.io/testversion/tr/research/pcb-motors/">
+  <link rel="alternate" hreflang="en" href="https://odtu.github.io/testversion/research/pcb-motors/">
+  <link rel="alternate" hreflang="tr" href="https://odtu.github.io/testversion/tr/research/pcb-motors/">
+  <link rel="icon" href="/images/favicon.png">
+</head>
+
+<body data-place="electrical-machines">
+<a class="skip" href="#main">İçeriğe geç</a>
+<div class="stage">
+  <canvas id="world" aria-hidden="true"></canvas>
+  <nav class="tags" aria-label="Map">
+    <a class="tag big" data-place="electrical-machines" href="/testversion/tr/research/electrical-machines/" aria-current="true">Elektrik makineleri</a>
+    <a class="tag big" data-place="renewable-energy" href="/testversion/tr/research/renewable-energy/">Yenilenebilir enerji</a>
+    <a class="tag big" data-place="power-electronics" href="/testversion/tr/research/power-electronics/">Güç elektroniği</a>
+    <a class="tag big" data-place="power-quality" href="/testversion/tr/research/power-quality/">Güç kalitesi</a>
+    <a class="tag big" data-place="smart-grids" href="/testversion/tr/research/smart-grids/">Akıllı şebekeler</a>
+    <a class="tag big" data-place="high-voltage" href="/testversion/tr/research/high-voltage/">Yüksek gerilim</a>
+    <a class="tag" data-place="about" href="/testversion/tr/about/">Hakkımızda</a>
+    <a class="tag" data-place="team" href="/testversion/tr/team/">Ekip</a>
+    <a class="tag" data-place="projects" href="/testversion/tr/projects/">Projeler</a>
+    <a class="tag" data-place="publications" href="/testversion/tr/publications/">Yayınlar</a>
+    <a class="tag" data-place="software" href="/testversion/tr/software/">Araçlar</a>
+    <a class="tag" data-place="industry" href="/testversion/tr/about/#companies">Sanayi</a>
+    <a class="tag" data-place="news" href="/testversion/tr/news/">Haberler</a>
+    <a class="tag" data-place="photos" href="/testversion/tr/pictures/">Fotoğraflar</a>
+    <a class="tag" data-place="contactus" href="/testversion/tr/contactus/">İletişim</a>
+  </nav>
+  <div class="back hang"><a href="/testversion/tr/"><img src="/images/Metu_powerlab.png" width="900" height="160" alt="METU PowerLab"><span>Haritaya dön</span></a><a class="lang" href="/testversion/research/pcb-motors/" lang="en" hreflang="en">English</a></div>
+</div>
+<main id="main" class="sheet">
+
+<header class="top"><p class="crumb"><a href="/testversion/tr/research/electrical-machines/">Elektrik Makineleri Tasarımı</a></p><h1>PCB motorlar</h1><p>Sargıları baskı devre kartındaki bakır yollar olan eksenel akılı motorlar.</p></header>
+<div class="figures" tabindex="0" role="group" aria-label="Görseller">
+  <figure><img src="/images/techpic/pcb1.jpg" alt="Stator kartı. Bakır yollar sargıların kendisidir."><figcaption>Stator kartı. Bakır yollar sargıların kendisidir.</figcaption></figure>
+  <figure><img src="/images/techpic/pcb3.png" alt="Motorun parçaları: bir PCB statorun iki yanında mıknatıslı iki rotor."><figcaption>Motorun parçaları: bir PCB statorun iki yanında mıknatıslı iki rotor.</figcaption></figure>
+  <figure><img src="/images/techpic/pcb2.jpg" alt="Test düzeneğinde motor modeli."><figcaption>Test düzeneğinde motor modeli.</figcaption></figure>
+</div>
+<div class="prose"><p>Eksenel akılı motorlar kısadır ve boyutlarına göre yüksek tork verir, ancak oluksuz statorlarını seri üretmek zordur. PCB motorda sargılar, herhangi bir devre kartı nasıl yapılıyorsa öyle yapılır. Bu yüzden hassastır, ucuza çoğaltılır ve onları süren elektronikle kolayca birleştirilir.</p>
+
+<h2 id="sargılar-neden-kartın-üzerinde">Sargılar neden kartın üzerinde?</h2>
+
+<ul>
+  <li>Kısa eksenel boy</li>
+  <li>Kolay üretim</li>
+  <li>Düşük tork dalgalanması</li>
+  <li>Yüksek tork yoğunluğu</li>
+  <li>Düşük endüktans, yani motor hızlı tepki verir</li>
+  <li>Girdap akımı kayıplarını küçük tutan ince bakır yollar</li>
+</ul>
+
+<h2 id="nasıl-çalışıyoruz">Nasıl çalışıyoruz?</h2>
+
+<p>Motoru Maxwell denklemlerinden hesaplıyor, en iyi ölçüleri genetik algoritmayla arıyor ve sonucu sonlu elemanlar analiziyle doğruluyoruz. Ardından bir prototip yapıp farklı yükler altında test ediyoruz.</p>
+
+<p>Son çalışmalarımız; motorla birlikte yapılan GaN transistörlü sürücüler, soğutma ve mekanik tasarım, rotor tam merkezde olmadığında neler olduğu ve pompa ya da tarım araçlarının direksiyonu gibi kullanımlar üzerinedir.</p>
+
+<h2 id="laboratuvardan-sanayiye">Laboratuvardan sanayiye</h2>
+
+<p>Laboratuvarımızdan doğan şirket <a href="https://novator.energy/">Novator Enerji</a>, <a href="https://novator.energy/products/novamot/">Novamot</a> adıyla sanayi için PCB motorlar geliştiriyor.</p>
+</div>
+<section>
+  <h2>Kişiler</h2>
+  <ul class="faces">
+    <li><img src="/images/teampic/ozan_keysan_hd.jpg" alt="" loading="lazy"><b>Ozan Keysan</b><span>Profesör</span></li>
+    <li><img src="/images/teampic/isik_emir.jpg" alt="" loading="lazy"><b>Işık Emir Altunkol</b><span>Yüksek lisans öğrencisi</span></li>
+    <li><img src="/images/teampic/elif_topaloglu.jpeg" alt="" loading="lazy"><b>Elif Topaloğlu</b><span>Yüksek lisans öğrencisi</span></li>
+    <li><img src="/images/teampic/ismail_macit.JPG" alt="" loading="lazy"><b>İsmail Macit</b><span>Yüksek lisans öğrencisi</span></li>
+    <li><img src="/images/teampic/Goktug_Tonay.jpeg" alt="" loading="lazy"><b>Göktuğ Tonay</b><span>Yüksek lisans öğrencisi</span></li>
+    <li><img src="/images/teampic/kaan_demirkoparan.jpg" alt="" loading="lazy"><b>Kaan Demirkoparan</b><span>Yüksek lisans öğrencisi</span></li>
+    <li><img src="/images/teampic/metin_ozdemir.jpeg" alt="" loading="lazy"><b>Metin Özdemir</b><span>Yüksek lisans öğrencisi</span></li>
+    <li><img src="/images/teampic/ekrem_turan_firat.jpg" alt="" loading="lazy"><b>Ekrem Turan Fırat</b><span>Lisans öğrencisi</span></li>
+    <li><img src="/images/teampic/yigit_emre_demiral.jpg" alt="" loading="lazy"><b>Yiğit Emre Demiral</b><span>Lisans öğrencisi</span></li>
+  </ul>
+  <p class="quiet">Önceki üyeler: Özgür Gülsuna, Furkan Tokgöz, Gökhan Çakal, Furkan Karakaya</p>
+</section>
+
+
+<section class="time"><h2>Projeler</h2>
+  <p class="scale" aria-hidden="true"><span>2014</span><span>2018</span><span>2022</span><span>2026</span></p>
+  <ul><li class="now"><b>Motor on Board</b>
+    <span>Sürüyor. Ozan Keysan, Kaan Demirkoparan, Ekrem Turan Fırat</span><i class="bar"><i style="left:75.0%;width:6.25%"></i></i></li><li><b>Otonom direksiyon için PCB motorlar</b>
+    <span>Sanayi, 2023-2025</span><i class="bar"><i style="left:56.25%;width:18.75%"></i></i></li><li><b>Yüksek başarımlı doğrusal servo eyleyici ve PCB motor</b>
+    <span>ASELSAN</span></li></ul>
+</section>
+
+<section>
+  <h2>Yayınlar</h2>
+  <ul class="pubs">
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1109/ecceeurope67962.2026.11738294">Static and Dynamic Planar Eccentricity Analysis for Different Pole-Slot Combinations of Axial-Flux PM Motors with PCB Stator</a>
+  <span class="pub-authors">Ö. Gülsuna, E. Topaloğlu, I. E. Altunkol, <b>O. Keysan</b></span>
+  <span class="pub-venue"><i>Energy Conversion Congress and Expo Europe (ECCE Europe)</i>, 2026</span>
+</li>
+
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1109/icem68283.2026.11757632">Loss- and Thermal-Constrained Design of a PCB Stator Double-Rotor Axial-Flux Motor for Immersed Pump Applications</a>
+  <span class="pub-authors">S. Sansoni, A. Fracassi, M. Gubitosa, I. E. Altunkol, E. Topaloğlu, <b>O. Keysan</b></span>
+  <span class="pub-venue"><i>International Conference on Electrical Machines (ICEM)</i>, 2026</span>
+</li>
+
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1109/icem68283.2026.11757591">Design and Validation of a Low-Speed PCB Hub Motor for Agricultural Steering Applications</a>
+  <span class="pub-authors">I. E. Altunkol, Ö. Gülsuna, İ. Macit, G. Tonay, <b>O. Keysan</b></span>
+  <span class="pub-venue"><i>International Conference on Electrical Machines (ICEM)</i>, 2026, <a href="https://hdl.handle.net/11511/121933">PDF</a></span>
+</li>
+
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1109/tie.2024.3390736">Design and Analysis of a GaN-Based Megahertz Integrated Motor Drive for a PCB Motor</a>
+  <span class="pub-authors">Ö. Gülsuna, F. Tokgöz, F. Karakaya, <b>O. Keysan</b></span>
+  <span class="pub-venue"><i>IEEE Transactions on Industrial Electronics</i>, 2024, 15 atıf, <a href="https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85193498382&origin=inward">PDF</a></span>
+</li>
+
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1109/tec.2022.3213896">Mechanical and Thermal Design of an Optimized PCB Motor for an Integrated Motor Drive System With GaNFETs</a>
+  <span class="pub-authors">F. Tokgöz, Ö. Gülsuna, F. Karakaya, G. Çakal, <b>O. Keysan</b></span>
+  <span class="pub-venue"><i>IEEE Transactions on Energy Conversion</i>, 2022, 31 atıf, <a href="https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85139820296&origin=inward">PDF</a></span>
+</li>
+
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1049/icp.2022.1088">Design of an optimized PCB motor with a GaN switched integrated motor drive</a>
+  <span class="pub-authors">F. Tokgöz, Ö. Gülsuna, F. Karakaya, G. Çakal, <b>O. Keysan</b></span>
+  <span class="pub-venue"><i>IET conference proceedings.</i>, 2022, 3 atıf, <a href="https://ieeexplore.ieee.org/document/9868630">PDF</a></span>
+</li>
+
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1049/iet-epa.2020.0622">Comparison of PCB winding topologies for axial‐flux permanent magnet synchronous machines</a>
+  <span class="pub-authors">F. Tokgöz, G. Çakal, <b>O. Keysan</b></span>
+  <span class="pub-venue"><i>IET Electric Power Applications</i>, 2020, 29 atıf, <a href="https://hdl.handle.net/11511/89162">PDF</a></span>
+</li>
+
+  <li class="pub">
+  <a class="pub-title" href="https://doi.org/10.1109/icem49940.2020.9271058">Design and Implementation of an Optimized Printed Circuit Board Axial-Flux Permanent Magnet Machine</a>
+  <span class="pub-authors">F. Tokgöz, G. Çakal, <b>O. Keysan</b></span>
+  <span class="pub-venue"><i>International Conference on Electrical Machines (ICEM)</i>, 2020, 18 atıf, <a href="https://hdl.handle.net/11511/88478">PDF</a></span>
+</li>
+
+  </ul>
+</section>
+<nav aria-label="Yakın konular">
+  <h2>Yakın konular</h2>
+  <ul class="tiles">
+    <li><a href="/testversion/tr/research/fault-tolerant-machines/"><b>Hataya dayanıklı makineler</b>Arızadan sonra çalışmayı sürdüren makineler ve arızayı erken fark eden sürücüler.</a></li>
+    <li><a href="/testversion/tr/research/electromagnetic-launchers/"><b>Elektromanyetik fırlatıcılar</b>Barut yerine akım kullanan fırlatıcıların modellenmesi, optimizasyonu ve testleri.</a></li>
+    <li><a href="/testversion/tr/research/flat-windings/"><b>Yassı sargılar</b>Levhadan kesilen, bükülen ve kaynatılan yassı iletkenlerden yapılmış statorlar.</a></li>
+    <li><a href="/testversion/tr/research/actuators-and-brakes/"><b>Eyleyiciler ve frenler</b>Bir yükü döndüren, tutan veya yavaşlatan özel makineler.</a></li>
+  </ul>
+</nav>
+
+<footer class="foot">
+  <nav aria-label="Sayfalar"><a href="/testversion/tr/">Harita</a> <a href="/testversion/tr/about/">Hakkımızda</a> <a href="/testversion/tr/team/">Ekip</a> <a href="/testversion/tr/research/">Araştırma</a> <a href="/testversion/tr/projects/">Projeler</a> <a href="/testversion/tr/publications/">Yayınlar</a> <a href="/testversion/tr/software/">Araçlar</a> <a href="/testversion/tr/news/">Haberler</a> <a href="/testversion/tr/pictures/">Fotoğraflar</a> <a href="/testversion/tr/contactus/">İletişim</a> <a class="lang" href="/testversion/research/pcb-motors/" lang="en" hreflang="en">English</a></nav>
+  <p>PowerLab, <a href="https://eee.metu.edu.tr/">Elektrik ve Elektronik Mühendisliği</a>, <a href="https://www.metu.edu.tr/">ODTÜ</a>, Ankara. <a href="https://github.com/odtu">GitHub</a>, <a href="https://www.linkedin.com/company/metu-power-lab/">LinkedIn</a>, <a href="https://www.instagram.com/metu_powerlab/">Instagram</a>, <a href="https://mailman.metu.edu.tr/mailman/listinfo/ee-powerlab">e-posta listesi</a></p>
+</footer>
+
+</main>
+<nav class="social" aria-label="Sosyal medya">
+  <a href="https://github.com/odtu" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+  <a href="https://www.linkedin.com/company/metu-power-lab/" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+  <a href="https://www.instagram.com/metu_powerlab/" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1.6" y="1.6" width="20.8" height="20.8" rx="6"/><circle cx="12" cy="12" r="4.9"/><circle cx="18" cy="6" r="1.4" fill="currentColor" stroke="none"/></svg></a>
+</nav>
+
+<script src="/testversion/js/site.js"></script>
+<script src="/testversion/js/world.js"></script>
+</body>
+</html>
