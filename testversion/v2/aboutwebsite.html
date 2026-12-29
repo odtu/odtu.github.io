@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to update this website | METU PowerLab</title>
+  <meta name="description" content="Most changes are one entry in a data file. You can make them on GitHub, without installing anything.">
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="METU PowerLab">
+  <meta property="og:title" content="How to update this website | METU PowerLab">
+  <meta property="og:description" content="Most changes are one entry in a data file. You can make them on GitHub, without installing anything.">
+  <meta property="og:url" content="https://odtu.github.io/testversion/v2/aboutwebsite.html">
+  <meta property="og:image" content="https://odtu.github.io/testversion/v2/images/share/letters.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400..900&display=swap">
+  <link rel="stylesheet" href="/testversion/v2/css/main.css">
+  <link rel="canonical" href="https://odtu.github.io/testversion/v2/aboutwebsite.html">
+  <script>document.documentElement.className = 'js'</script>
+  <link rel="icon" href="/images/favicon.png">
+</head>
+
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header id="bar"><a class="logo" href="/testversion/v2/"><img src="/images/Metu_powerlab.png" width="900" height="160" alt="METU PowerLab"></a>
+<nav id="links" aria-label="Sections"><a href="/testversion/v2/#about">About</a><a href="/testversion/v2/#team">Team</a><a href="/testversion/v2/#research">Research</a><a href="/testversion/v2/#projects">Projects</a><a href="/testversion/v2/#publications">Publications</a><a href="/testversion/v2/#tools">Tools</a><a href="/testversion/v2/#news">News</a><a href="/testversion/v2/#photos">Photos</a><a href="/testversion/v2/#contact">Contact</a></nav></header>
+
+<main id="page"><section class="part alone">
+<h2>How to update this website</h2>
+<div class="body text"><p class="lead">Most changes are one entry in a data file. You can make them on GitHub, without installing anything.</p>
+<p>Open the file in the <a href="https://github.com/odtu/odtu.github.io">website repository</a>, press the pencil button, copy an existing entry, change it and save it as a pull request. The comments at the top of each file explain its fields.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>To change</th>
+      <th>Edit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Graduate students</td>
+      <td><code class="language-plaintext highlighter-rouge">_data/team_members.yml</code></td>
+    </tr>
+    <tr>
+      <td>Undergraduate researchers</td>
+      <td><code class="language-plaintext highlighter-rouge">_data/undergraduate.yml</code></td>
+    </tr>
+    <tr>
+      <td>Alumni</td>
+      <td><code class="language-plaintext highlighter-rouge">_data/alumni.yml</code></td>
+    </tr>
+    <tr>
+      <td>Faculty</td>
+      <td><code class="language-plaintext highlighter-rouge">_data/professors.yml</code></td>
+    </tr>
+    <tr>
+      <td>Projects</td>
+      <td><code class="language-plaintext highlighter-rouge">_data/projects.yml</code></td>
+    </tr>
+    <tr>
+      <td>News and announcements</td>
+      <td><code class="language-plaintext highlighter-rouge">_data/news.yml</code></td>
+    </tr>
+    <tr>
+      <td>Tools</td>
+      <td><code class="language-plaintext highlighter-rouge">_data/software.yml</code></td>
+    </tr>
+    <tr>
+      <td>Large photos, spin-off company</td>
+      <td><code class="language-plaintext highlighter-rouge">_data/home.yml</code></td>
+    </tr>
+    <tr>
+      <td>Companies and funders</td>
+      <td><code class="language-plaintext highlighter-rouge">_data/partners.yml</code></td>
+    </tr>
+    <tr>
+      <td>Names and colours of the letters</td>
+      <td><code class="language-plaintext highlighter-rouge">_data/letters.yml</code></td>
+    </tr>
+    <tr>
+      <td>Menu and order of the page</td>
+      <td><code class="language-plaintext highlighter-rouge">_data/menu.yml</code></td>
+    </tr>
+    <tr>
+      <td>Patents</td>
+      <td><code class="language-plaintext highlighter-rouge">_data/patents.yml</code></td>
+    </tr>
+    <tr>
+      <td>Text, people and papers of a research topic</td>
+      <td><code class="language-plaintext highlighter-rouge">_pages/research-*.md</code> and <code class="language-plaintext highlighter-rouge">_pages/area-*.md</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="turkish">Turkish</h2>
+
+<p>The whole site is one page. It opens in English and its Turkish twin is at <code class="language-plaintext highlighter-rouge">/tr/</code>. In the data files, write the Turkish text in a <code class="language-plaintext highlighter-rouge">tr:</code> line under the English one (news, projects, companies, tools, photos). Without it the Turkish page shows the English text. The Turkish text of a research topic is in <code class="language-plaintext highlighter-rouge">_pages/tr/</code>, short words such as headings and buttons are in <code class="language-plaintext highlighter-rouge">_data/tr.yml</code>.</p>
+
+<h2 id="pictures-and-papers">Pictures and papers</h2>
+
+<p>Portraits go to <code class="language-plaintext highlighter-rouge">images/teampic/</code>. Square pictures of about 600 x 600 pixels work best.</p>
+
+<p>The publication list updates itself every month. Add a missing paper to <code class="language-plaintext highlighter-rouge">_data/publications_manual.yml</code>.</p>
+
+<p>The look of the site is in <code class="language-plaintext highlighter-rouge">css/main.scss</code>, the parts of the page are in <code class="language-plaintext highlighter-rouge">_includes/sections/</code>, and the letters are drawn in <code class="language-plaintext highlighter-rouge">js/letters.js</code>. Addresses of the old pages, such as <code class="language-plaintext highlighter-rouge">/team/</code>, lead to their part of the page.</p>
+
+</div></section></main>
+
+<script src="/testversion/v2/js/site.js"></script>
+</body>
+</html>
