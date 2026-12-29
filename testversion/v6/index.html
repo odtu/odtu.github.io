@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>v6 · METU PowerLab: a day of electricity</title>
+<link rel="icon" href="../shared/img/icon-transparent.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500..900&family=Alegreya+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<header id="top"><a href="#" class="name">METU PowerLab</a><nav id="links" aria-label="Pages"></nav></header>
+<section id="now"><time id="clock"></time><h1 id="title"></h1><p id="line"></p><a id="read" class="btn" href="#"></a></section>
+<div id="day"><div id="stops"></div><input id="t" type="range" min="0" max="24" step="0.02" aria-label="Time of day"></div>
+<main id="panel" tabindex="-1" hidden></main>
+<script src="../shared/data.js"></script><script src="../shared/lab.js"></script><script src="scene.js"></script><script src="app.js"></script>
+</body></html>

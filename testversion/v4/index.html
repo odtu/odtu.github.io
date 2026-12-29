@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>v4 · METU PowerLab</title>
+<link rel="icon" href="../shared/img/icon-transparent.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jura:wght@400..700&family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c" aria-hidden="true"></canvas>
+<header id="intro"><h1>METU PowerLab</h1><p>We design electrical machines and the electronics that drive them, and we study the grid that connects them to wind, sun and water.</p><p class="hint">Each coil is a research topic. Drag the rotor to spin it.</p></header>
+<div id="hub" aria-live="polite"></div>
+<nav id="coils" class="vh" aria-label="Research topics"></nav>
+<nav id="pads" aria-label="Pages"></nav>
+<main id="panel" tabindex="-1" hidden></main>
+<script src="../shared/data.js"></script><script src="../shared/lab.js"></script><script src="pages.js"></script><script src="motor.js"></script>
+</body></html>

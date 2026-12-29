@@ -1,0 +1,52 @@
+/* Theme 5: one day of electricity. The hour sets every colour on the page; --fg, --sheet and --tx come from app.js. */
+*{box-sizing:border-box}
+body{margin:0;height:100vh;height:100dvh;overflow:hidden;background:#101840;color:var(--fg);font:500 20px/1.42 "Alegreya Sans",sans-serif}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1.5px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:4px}
+#scene{position:fixed;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}#scene.grab{cursor:grabbing}
+#top{position:fixed;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:baseline;gap:10px 40px;padding:26px 5vw;z-index:2;pointer-events:none}#top a{pointer-events:auto}
+.name{font:800 27px/1 Alegreya;text-decoration:none}
+#links{display:flex;gap:6px 26px;flex-wrap:wrap}#links a{text-decoration:none}#links a:hover,#links a.on{text-decoration:underline}
+#now{position:fixed;left:5vw;top:13vh;width:min(500px,90vw);pointer-events:none;transition:opacity .3s}
+#clock{display:block;font:700 clamp(76px,10.5vw,158px)/.86 Alegreya;font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.04em;margin-left:-.03em}
+#title{font:800 40px/1.05 Alegreya;margin:26px 0 8px}
+#line{margin:0 0 22px;font-size:22px;line-height:1.35;max-width:24em}
+.btn{display:inline-block;font:700 19px/1 "Alegreya Sans";border:0;border-radius:30px;background:var(--fg);color:var(--inv);padding:13px 24px 15px;text-decoration:none;cursor:pointer;pointer-events:auto}.btn:hover{background:#ffc24a;color:#1b1840}
+#day{position:fixed;left:5vw;right:5vw;bottom:26px;z-index:2}
+#t{-webkit-appearance:none;appearance:none;display:block;width:100%;height:18px;margin:0;border-radius:12px;background:var(--strip);border:2px solid #fff;cursor:grab}
+#t::-webkit-slider-thumb{-webkit-appearance:none;width:42px;height:42px;border-radius:50%;background:var(--orb);border:3px solid #fff;box-shadow:0 2px 14px #0006}
+#t::-moz-range-thumb{width:38px;height:38px;border-radius:50%;background:var(--orb);border:3px solid #fff}
+#stops{position:relative;height:56px;color:#fff;margin:0 21px}
+#stops a{position:absolute;bottom:18px;transform:translateX(-50%);text-decoration:none;text-align:center;white-space:nowrap;font-size:17px;line-height:1.1;padding:4px 6px;text-shadow:0 1px 8px #0b1030b0}#stops a:hover{text-decoration:underline}#stops a.on{font-weight:800}
+#stops a:after{content:"";position:absolute;left:50%;bottom:-8px;width:3px;height:9px;margin-left:-1.5px;background:#fff}
+/* a page: a sheet in the colour of the hour, the scene stays above it */
+#panel{position:fixed;inset:27vh 0 0 0;z-index:4;background:var(--sheet);color:var(--tx);overflow-y:auto;outline:none;padding:0 5vw 90px;animation:rise .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes rise{from{transform:translateY(60vh)}}
+.open #top{background:var(--sheet);color:var(--tx);padding-top:18px;padding-bottom:18px}
+.open #now{opacity:0;visibility:hidden}.open #day{display:none}
+.head{display:flex;justify-content:space-between;gap:30px;align-items:flex-start;padding:38px 0 26px}
+.head h2{font:800 clamp(42px,6vw,84px)/.95 Alegreya;letter-spacing:-.02em;margin:0;max-width:14ch;text-wrap:balance}
+#panel .btn{background:var(--tx);color:var(--sheet)}#panel .btn:hover{background:#ffc24a;color:#1b1840}
+.lead{font-size:27px;line-height:1.28;max-width:32em;margin:0 0 20px}
+#panel p{max-width:36em}h3{font:800 34px/1.05 Alegreya;margin:58px 0 18px}h4{font-size:22px;line-height:1.2;margin:22px 0 4px}#panel ul{padding-left:20px;margin:6px 0}
+/* topics side by side */
+.topics{display:grid;grid-template-columns:minmax(230px,300px) minmax(0,1fr);gap:20px 64px;margin-top:44px;align-items:start}
+.topics nav{position:sticky;top:24px;display:flex;flex-direction:column;gap:2px}
+.topics nav a{font:700 24px/1.12 Alegreya;text-decoration:none;padding:9px 0;opacity:.72}.topics nav a:hover{opacity:1}.topics nav a.on{opacity:1;text-decoration:underline;text-decoration-color:#f0932b;text-decoration-thickness:4px;text-underline-offset:7px}
+.topics article>.lead{font-size:25px}
+.topics article h3:first-child{margin-top:0;font-size:44px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin:24px 0}.figs figure{margin:0}.figs img{width:100%;height:260px;object-fit:contain;background:#fff;border-radius:14px;display:block;padding:10px}figcaption{font-size:17.5px;line-height:1.25;margin-top:8px}
+.people{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:28px 20px}
+.people.big{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));max-width:1150px}
+.people img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px 10px 10px;display:block;margin-bottom:10px}
+.people b{display:block;line-height:1.1}.people small{display:block;font-size:16.5px;line-height:1.2;margin-top:3px}
+.rows{list-style:none;padding:0!important;max-width:900px}.rows li{padding:12px 0;line-height:1.3;border-top:1px solid color-mix(in srgb,var(--tx) 28%,transparent)}.rows small{display:block;font-size:17.5px;margin-top:3px;opacity:.86}
+.rows.hours li{display:grid;grid-template-columns:150px 1fr;gap:20px}.rows.hours time{font:700 21px/1.3 Alegreya;font-variant-numeric:lining-nums}
+.logos{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}.logos li{background:#fff;color:#1b1840;border-radius:14px;padding:18px;font-size:17px;line-height:1.25}.logos img{height:46px;max-width:120px;object-fit:contain;object-position:left;display:block;margin-bottom:10px}.logos b{display:block}
+input[type=search]{font:500 21px "Alegreya Sans";width:100%;max-width:640px;padding:12px 20px 14px;border-radius:30px;border:2px solid var(--tx);background:none;color:inherit}input::placeholder{color:inherit;opacity:.75}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}.photos figure{margin:0}.photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+@media(max-width:1100px){#stops a span{display:none}}
+@media(max-width:860px){.open #links{display:none}#top{padding:16px 18px;display:block}.name{font-size:24px}#links{margin-top:9px;gap:3px 15px;font-size:17px}#now{left:18px;top:122px}#clock{font-size:84px}#title{font-size:32px;margin-top:14px}#line{font-size:19px}#day{left:18px;right:18px;bottom:20px}#stops{height:42px}#stops a{font-size:13px;padding:4px 1px}
+#panel{inset:130px 0 0 0;padding:0 18px 60px}.head{padding:22px 0 16px}.topics{grid-template-columns:1fr}.topics nav{position:static}.topics nav a{font-size:21px;padding:5px 0}.two{grid-template-columns:1fr}.rows.hours li{grid-template-columns:1fr;gap:0}.people{grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:20px 14px}.people.big{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){#panel{animation:none}}

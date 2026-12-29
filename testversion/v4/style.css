@@ -1,0 +1,53 @@
+/* Theme 2: the page is a circuit board and its PCB motor is the menu. Colours come from the lab's own stator board. */
+:root{--mask:#141a7c;--deep:#0d1160;--under:#2831a6;--cu:#dcb450;--silk:#f3f4ee;--soft:#c3c8f0;--term:#2a9df4}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--mask);color:var(--silk);font:400 17px/1.55 "Hanken Grotesk",sans-serif;overflow:hidden}
+a{color:inherit;text-decoration-color:var(--cu);text-underline-offset:3px}a:hover{color:var(--cu)}
+:focus-visible{outline:2px solid var(--cu);outline-offset:3px}
+.vh:not(:focus-within){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.vh:focus-within{position:fixed;z-index:9;left:20px;top:20px;background:var(--deep);padding:14px;max-height:80vh;overflow:auto;display:flex;flex-direction:column}
+#c{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}#c.grab{cursor:grabbing}#c.over{cursor:pointer}
+h1,h2,h3,#pads a,#hub{font-family:Jura,sans-serif}
+#intro{position:fixed;left:52px;top:46px;width:330px;transition:opacity .35s,transform .5s;pointer-events:none}
+#intro h1{font-size:62px;line-height:.98;font-weight:600;margin:0 0 22px;letter-spacing:-.02em}
+#intro p{margin:0 0 16px}#intro .hint{color:var(--soft);max-width:280px}
+#hub{position:fixed;transform:translate(-50%,-50%);text-align:center;pointer-events:none;transition:opacity .3s;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center}
+#hub b{font-size:25px;line-height:1.12;font-weight:700}#hub span{font:400 15px/1.35 "Hanken Grotesk"}
+#pads{position:fixed;right:0;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:22px;transition:transform .5s,opacity .3s}
+#pads a{display:flex;align-items:center;gap:16px;text-decoration:none;font-size:21px;font-weight:600;padding-right:34px;height:38px;width:226px}
+#pads a:before{content:"";width:44px;height:26px;border-radius:5px;background:var(--cu);box-shadow:inset 0 0 0 5px #f0d183,inset 0 0 0 6px #a88124;flex:none}
+#pads a:hover:before,#pads a.on:before{background:#fff}
+#panel{position:fixed;inset:0 0 0 auto;width:calc(100% - 560px);overflow-y:auto;padding:46px 270px 80px 34px;outline:none;animation:in .5s .12s both cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:translateX(50px)}}
+.open #intro{opacity:0;transform:translateX(-60px);visibility:hidden}.open #hub{opacity:0}
+.back{font:600 18px Jura;background:none;border:2px solid var(--silk);border-radius:4px;color:inherit;padding:6px 16px;cursor:pointer;margin-bottom:26px}.back:hover{background:var(--silk);color:var(--mask)}
+h2{font-size:clamp(34px,4vw,56px);line-height:1.02;font-weight:600;letter-spacing:-.015em;margin:0 0 14px;text-wrap:balance}
+h3{font-size:25px;font-weight:700;margin:44px 0 14px;line-height:1.2}h4{margin:26px 0 6px;font-size:18px}
+.lead{font-size:21px;line-height:1.42;color:var(--silk);max-width:44ch;margin:0 0 26px}
+#panel p{max-width:64ch}#panel ul{padding-left:20px}li::marker{color:var(--cu)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;margin:26px 0}.figs figure{margin:0}
+.figs img{width:100%;height:240px;object-fit:contain;background:#fff;display:block;border-radius:4px}figcaption{font-size:15px;margin-top:8px;color:var(--soft)}
+/* a person is a component on the board: white outline, gold pads on two sides */
+.parts{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:30px 34px;padding:0 0 0 10px!important;list-style:none;margin:0}
+.parts.big{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.chip{position:relative;margin:0 12px 12px 12px}
+.chip:before,.chip:after{content:"";position:absolute;top:8px;bottom:8px;width:13px;background:repeating-linear-gradient(var(--cu) 0 9px,transparent 9px 18px)}
+.chip:before{left:-13px;border-radius:3px 0 0 3px}.chip:after{right:-13px}
+.chip img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border:2px solid var(--silk);border-radius:3px}
+.parts b{display:block;line-height:1.2;font-size:17px}.parts small{display:block;font-size:14.5px;color:var(--soft);line-height:1.35;margin-top:3px}
+.rows{list-style:none;padding:0!important;margin:0}.rows li{border-top:1.5px solid var(--under);padding:13px 0;line-height:1.4}.rows small{display:block;color:var(--soft);font-size:15px;margin-top:3px}
+.rows .live:before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--cu);box-shadow:0 0 0 4px #dcb45040;margin:0 12px 0 4px}
+.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px;padding:0!important;list-style:none}.logos li{background:#fff;color:#1a1d3d;border-radius:4px;padding:16px;font-size:14.5px;line-height:1.35}.logos img{height:44px;max-width:120px;object-fit:contain;object-position:left;display:block;margin-bottom:10px}.logos b{display:block}
+.find{display:flex;gap:12px;flex-wrap:wrap}.find input{flex:1 1 240px;font:inherit;color:inherit;background:var(--deep);border:2px solid var(--silk);border-radius:4px;padding:11px 14px}.find input::placeholder{color:var(--soft)}
+.btn{font:600 17px Jura;border:0;border-radius:4px;background:var(--cu);color:#1b1500;padding:10px 20px;cursor:pointer;text-decoration:none;display:inline-block}.btn:hover{background:#fff;color:#1b1500}
+.photos{columns:2;column-gap:18px}.photos figure{margin:0 0 18px;break-inside:avoid}.photos img{width:100%;border-radius:4px;display:block}
+.links a{margin-right:14px}
+@media(max-width:1180px){#panel{padding-right:60px;width:calc(100% - 420px)}.open #pads{transform:translate(110%,-50%)}#intro{width:270px;left:32px}#intro h1{font-size:48px}#pads a{width:190px;font-size:18px}}
+@media(max-width:860px){
+#intro{left:20px;right:20px;top:18px;width:auto}#intro h1{font-size:38px;margin-bottom:8px}#intro p{font-size:16px;line-height:1.4;margin-bottom:6px}#intro .hint{display:none}
+#hub b{font-size:16px}#hub span{display:none}
+#pads{top:auto;bottom:14px;left:14px;right:14px;transform:none;flex-flow:row wrap;gap:8px 6px}#pads a{width:calc(50% - 3px);padding:0;gap:10px;font-size:17px;height:34px}#pads a:before{width:32px;height:22px}
+.open #pads{transform:translateY(130%)}
+#panel{inset:auto 0 0 0;width:auto;top:200px;padding:22px 20px 60px;background:var(--mask);border-top:2px solid var(--silk)}.parts{gap:24px 14px;grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}.photos{columns:1}.parts.big{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}}
+@media(prefers-reduced-motion:reduce){#panel{animation:none}#intro,#pads{transition:none}}
